@@ -12,6 +12,11 @@
   --font-body: var(--font-inter);
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4rem;
+}
+
 body {
   background: var(--color-beige);
   color: var(--color-ink);

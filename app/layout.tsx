@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Fraunces, JetBrains_Mono, Inter } from "next/font/google";
 import "./globals.css";
+import Masthead from "@/components/Masthead";
 
 const fraunces = Fraunces({
   variable: "--font-fraunces",
@@ -36,7 +37,10 @@ export default function RootLayout({
       lang="en"
       className={`${fraunces.variable} ${jetbrainsMono.variable} ${inter.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <Masthead />
+        {children}
+      </body>
     </html>
   );
 }
