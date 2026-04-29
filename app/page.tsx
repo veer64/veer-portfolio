@@ -106,18 +106,144 @@ export default function Home() {
       </section>
 
       {/* ============================================================
-          SECTION 1 — ROOTS (placeholder)
+          SECTION 1 — ROOTS · Frame 1: Brother in Kashmir
           ============================================================ */}
-      <section id="roots" className="scroll-mt-16 min-h-screen border-t-[1.5px] border-ink">
+      <section id="roots" className="scroll-mt-16">
+        
+        {/* TagBar specific to Roots / Frame 1 */}
+        <div className="px-6 sm:px-10 lg:px-16">
+          <TagBar
+            left={<><span className="text-ink">CHAPTER </span><span className="text-red font-bold">01</span></>}
+            center="THE INDIA YEARS"
+            right="Pune · Vellore · 2002–2024"
+          />
+        </div>
+
+        {/* Main content */}
         <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
-          <Kicker>SECTION 1 — ROOTS · placeholder</Kicker>
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12">
+
+            {/* LEFT COLUMN */}
+            <div className="lg:col-span-3">
+
+              {/* Kicker */}
+              <div className="mb-8 lg:mb-10">
+                <Kicker>WHERE IT ALL BEGAN</Kicker>
+              </div>
+
+               {/* Headline composition: 01 + Roots / & Origins */}
+              <div className="relative">
+                {/* Top row: 01 (red) and Roots (ink) side by side */}
+                <div className="flex items-start gap-4 lg:gap-8">
+                  <span 
+                    className="font-display italic font-black text-red text-[7rem] sm:text-[11rem] lg:text-[15rem] leading-[0.85] tracking-[-0.05em]"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    01
+                  </span>
+                  <span 
+                    className="font-display italic font-black text-ink text-[3.5rem] sm:text-[5.5rem] lg:text-[7rem] leading-[1.1] tracking-[-0.03em] mt-4 lg:mt-8"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    Roots
+                  </span>
+                </div>
+                
+                {/* Red rule between Roots and & Origins */}
+                <div className="w-[55px] h-[3px] bg-red mt-2 mb-2 lg:mt-3 lg:mb-3 ml-[6.5rem] lg:ml-[14rem]" aria-hidden="true"></div>
+                
+                 {/* Bottom row: & Origins, indented to align under "Roots" */}
+                <div className="ml-[7.5rem] lg:ml-[17rem] -mt-4 lg:-mt-6">
+                  <span 
+                    className="font-display italic font-black text-ink text-[3.5rem] sm:text-[5.5rem] lg:text-[7rem] leading-[1] tracking-[-0.03em]"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    &amp; Origins
+                  </span>
+                </div>
+              </div>
+
+              {/* Body lead — two lines with mid-line emphasis */}
+              <p
+                className="font-display italic font-normal text-ink text-lg sm:text-xl lg:text-2xl leading-[1.6] tracking-[-0.003em] mt-10 lg:mt-14 max-w-[640px]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                Before the code, <span className="text-red font-bold">there was a court.</span><br />
+                Before the models, there was a brother.
+              </p>
+
+              {/* Stat strip: 3 cells, no vertical dividers */}
+              <div className="mt-10 lg:mt-14 max-w-[640px] border-y-[1px] border-solid border-ink grid grid-cols-3">
+                <div className="py-4 pr-4">
+                  <div className="font-mono text-[10px] uppercase tracking-[0.05em] text-red font-medium">LOCATION</div>
+                  <div className="font-mono text-[12px] uppercase tracking-[0.05em] text-ink font-medium mt-2">INDIA</div>
+                </div>
+                <div className="py-4 px-4">
+                  <div className="font-mono text-[10px] uppercase tracking-[0.05em] text-red font-medium">YEARS</div>
+                  <div className="font-mono text-[12px] uppercase tracking-[0.05em] text-ink font-medium mt-2">2002 – 2024</div>
+                </div>
+                <div className="py-4 pl-4">
+                  <div className="font-mono text-[10px] uppercase tracking-[0.05em] text-red font-medium">CAST</div>
+                  <div className="font-mono text-[12px] uppercase tracking-[0.05em] text-ink font-medium mt-2">NISHANT · MUMMY &amp; DADDY · ME</div>
+                </div>
+              </div>
+
+              {/* Pull quote panel */}
+              <div className="mt-10 lg:mt-14 max-w-[670px]">
+                
+                {/* IN ONE LINE kicker */}
+                <div className="mb-4 lg:mb-6">
+                  <Kicker>IN ONE LINE</Kicker>
+                </div>
+
+                {/* The quote */}
+                <p
+                  className="font-display italic font-normal text-ink text-2xl sm:text-3xl lg:text-[2rem] leading-[1.25] tracking-[-0.005em]"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  My brother put a <span className="text-red font-bold">basketball</span> in my hand and a dataset on my screen. I never stopped dribbling either one.
+                </p>
+
+                {/* Red rule + dedication */}
+                <div className="mt-6 w-[99px] h-[3px] bg-red" aria-hidden="true"></div>
+                <p className="font-mono text-[11px] uppercase tracking-[0.03em] text-ink font-medium mt-3">
+                  — FOR <span className="text-red">NISHANT</span>
+                </p>
+
+              </div>
+
+            </div>
+
+            {/* RIGHT COLUMN — Photo */}
+            <div className="lg:col-span-2">
+              <PhotoCard
+                src="/photos/veer%20and%20brother.png"
+                alt="Nishant and Veer in Kashmir, around 2010"
+                width={520}
+                height={390}
+                label="CHAPTER 01"
+                fig="FIG. 02"
+                caption={"NISHANT · VEER · KASHMIR · ~2010"}
+              />
+
+              {/* Caption body — "The first person..." in italic Fraunces with red emphasis */}
+              <p
+                className="font-display italic font-normal text-ink text-base lg:text-[1rem] leading-[1.4] mt-3 max-w-[520px]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                <span className="text-red font-bold">The first person</span> who showed me something was cool before the world decided it was.
+              </p>
+
+            </div>
+
+          </div>
         </div>
       </section>
 
       {/* ============================================================
           SECTION 2 — HUSTLE (placeholder)
           ============================================================ */}
-      <section id="hustle" className="scroll-mt-16 min-h-screen border-t-[1.5px] border-ink">
+      <section id="hustle" className="scroll-mt-16">
         <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
           <Kicker>SECTION 2 — HUSTLE · placeholder</Kicker>
         </div>
@@ -126,7 +252,7 @@ export default function Home() {
       {/* ============================================================
           SECTION 3 — THE MOVE (placeholder)
           ============================================================ */}
-      <section id="the-move" className="scroll-mt-16 min-h-screen border-t-[1.5px] border-ink">
+      <section id="the-move" className="scroll-mt-16">
         <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
           <Kicker>SECTION 3 — THE MOVE · placeholder</Kicker>
         </div>
@@ -135,7 +261,7 @@ export default function Home() {
       {/* ============================================================
           SECTION 4 — THE NEXT (placeholder)
           ============================================================ */}
-      <section id="the-next" className="scroll-mt-16 min-h-screen border-t-[1.5px] border-ink">
+      <section id="the-next" className="scroll-mt-16">
         <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
           <Kicker>SECTION 4 — THE NEXT · placeholder</Kicker>
         </div>
