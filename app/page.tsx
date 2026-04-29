@@ -2,6 +2,7 @@ import TagBar from '@/components/TagBar';
 import Kicker from '@/components/Kicker';
 import Link from 'next/link';
 import PhotoCard from '@/components/PhotoCard';
+import Image from 'next/image';
 
 export default function Home() {
   return (
@@ -968,6 +969,164 @@ export default function Home() {
               className="inline-flex items-center justify-center px-6 h-[50px] bg-ink text-cream font-mono text-[10px] uppercase tracking-[0.05em] font-medium hover:opacity-90 transition-opacity"
             >
               <span className="text-red">↓</span>&nbsp;&nbsp;SCROLL FOR THE LONG READS
+            </Link>
+          </div>
+
+        </div>
+        {/* ============================================================
+            HUSTLE FRAME 2 — NY Life Pt I: The System
+            ============================================================ */}
+        
+        {/* Anchor target for the "↓ SCROLL FOR THE LONG READS" CTA above */}
+        <div id="hustle-nyl-1" className="scroll-mt-16"></div>
+
+        {/* TagBar */}
+        <div className="px-6 sm:px-10 lg:px-16 mt-16 lg:mt-24">
+          <TagBar
+            left={<><span className="text-ink">Feature </span><span className="text-red font-medium">01</span><span className="text-ink"> of 03</span></>}
+            center={<span className="text-red">New York Life · Part I · The System</span>}
+            right="NYC · SUMMER 2025"
+          />
+        </div>
+
+        {/* Main content */}
+        <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
+
+          {/* Kicker */}
+          <div className="mb-8 lg:mb-10">
+            <Kicker>THE FIRST LONG READ</Kicker>
+          </div>
+
+          {/* Header row: hero headline (left) + intro paragraph (right) */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+
+            {/* Hero headline — spans 7 columns on desktop */}
+            <div className="lg:col-span-7">
+              <h2
+                className="font-display italic font-black text-ink text-4xl sm:text-6xl lg:text-[4.75rem] leading-[1.05] tracking-[-0.025em]"
+                style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+              >
+                Teaching a retriever<br />
+                to see <span className="text-red">and</span> read<br />
+                at the same time.
+              </h2>
+            </div>
+
+            {/* Intro paragraph — spans 5 columns on desktop */}
+            <div className="lg:col-span-5 lg:pt-6">
+              <p
+                className="font-display italic font-normal text-ink text-base lg:text-lg leading-[1.55] tracking-[-0.003em] max-w-[500px]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                Insurance PDFs are <span className="text-red font-bold not-italic">messy</span> — dense text, charts, forms, stamped scans. A text-only retriever misses the visual stuff. A vision-only one forgets the words. <span className="text-red font-bold">So I built one that does both</span>, and an evaluation harness to prove it.
+              </p>
+            </div>
+
+          </div>
+
+          {/* The diagram (SVG) */}
+          <div className="mt-12 lg:mt-16">
+            <Image
+              src="/photos/nyl-retrieval-diagram.svg"
+              alt="Retrieval engine architecture — query splits into vision encoder (ColQwen2) and text encoder (Titan V2) branches, scores interpolate, dynamic cut selects top-K pages"
+              width={1380}
+              height={502}
+              className="w-full h-auto"
+            />
+          </div>
+
+          {/* Legend strip — A/B/C/D descriptions */}
+          <div className="mt-8 lg:mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10 border-t-[1.5px] border-ink pt-6 lg:pt-8">
+
+            {/* A — PARALLEL, NOT STACKED */}
+            <div>
+              <div className="flex items-center gap-3 mb-3">
+                <div className="w-7 h-7 rounded-full bg-red flex items-center justify-center">
+                  <span className="font-display italic font-black text-cream text-base leading-none" style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}>A</span>
+                </div>
+                <div className="font-mono text-[10px] uppercase tracking-[0.04em] text-ink font-semibold">
+                  PARALLEL, NOT STACKED
+                </div>
+              </div>
+              <p
+                className="font-display italic font-normal text-ink text-[14px] leading-[1.45]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                Two encoders, one query, running in <span className="text-red font-bold">parallel</span>. Each produces its own per-page score.
+              </p>
+            </div>
+
+            {/* B — INTERPOLATED, NOT CONCATENATED */}
+            <div>
+              <div className="flex items-center gap-3 mb-3">
+                <div className="w-7 h-7 rounded-full bg-red flex items-center justify-center">
+                  <span className="font-display italic font-black text-cream text-base leading-none" style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}>B</span>
+                </div>
+                <div className="font-mono text-[10px] uppercase tracking-[0.04em] text-ink font-semibold">
+                  INTERPOLATED, NOT CONCATENATED
+                </div>
+              </div>
+              <p
+                className="font-display italic font-normal text-ink text-[14px] leading-[1.45]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                Scores combined via a <span className="text-red font-bold">weighted sum</span>. <span className="text-red font-bold">Grid searched</span> α across 5 values, plus Top-K and threshold settings.
+              </p>
+            </div>
+
+            {/* C — TUNED PER CONFIG */}
+            <div>
+              <div className="flex items-center gap-3 mb-3">
+                <div className="w-7 h-7 rounded-full bg-red flex items-center justify-center">
+                  <span className="font-display italic font-black text-cream text-base leading-none" style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}>C</span>
+                </div>
+                <div className="font-mono text-[10px] uppercase tracking-[0.04em] text-ink font-semibold">
+                  TUNED PER CONFIG
+                </div>
+              </div>
+              <p
+                className="font-display italic font-normal text-ink text-[14px] leading-[1.45]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                Best α depends on the <span className="text-red font-bold">document set and query type</span> — selected empirically from the grid search.
+              </p>
+            </div>
+
+            {/* D — DYNAMIC, NOT FIXED */}
+            <div>
+              <div className="flex items-center gap-3 mb-3">
+                <div className="w-7 h-7 rounded-full bg-red flex items-center justify-center">
+                  <span className="font-display italic font-black text-cream text-base leading-none" style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}>D</span>
+                </div>
+                <div className="font-mono text-[10px] uppercase tracking-[0.04em] text-ink font-semibold">
+                  DYNAMIC, NOT FIXED
+                </div>
+              </div>
+              <p
+                className="font-display italic font-normal text-ink text-[14px] leading-[1.45]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                Threshold cuts at the <span className="text-red font-bold">biggest ratio spike</span> between <span className="text-red font-bold">consecutive scores</span>.
+              </p>
+            </div>
+
+          </div>
+
+          {/* Closing transition row: text (left) + CTA button (right) */}
+          <div className="mt-12 lg:mt-16 flex justify-between items-center gap-6 flex-wrap">
+            <p
+              className="font-display italic font-normal text-ink text-base lg:text-[1.0625rem] leading-[1.5] max-w-[800px]"
+              style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+            >
+              That&apos;s the architecture. But a retriever is only as good as the numbers that prove it. <span className="text-red font-bold italic">Turn the page</span> — Part II is where we ran the experiments and read the telemetry.
+            </p>
+
+            <Link
+              href="#hustle-nyl-2"
+              scroll={false}
+              className="inline-flex items-center justify-center px-6 h-[44px] bg-ink text-cream font-mono text-[11px] uppercase tracking-[0.05em] font-medium hover:opacity-90 transition-opacity"
+            >
+              <span className="text-red">→</span>&nbsp;&nbsp;PART II · THE PROOF
             </Link>
           </div>
 
