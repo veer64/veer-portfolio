@@ -546,6 +546,180 @@ export default function Home() {
           </div>
 
         </div>
+        {/* ============================================================
+            FRAME 4 (Closing) — Four-year timeline + receipt + handoff
+            ============================================================ */}
+        
+        {/* TagBar */}
+        <div className="px-6 sm:px-10 lg:px-16 mt-16 lg:mt-24">
+          <TagBar
+            left={<><span className="text-ink">CHAPTER </span><span className="text-red font-medium">01</span></>}
+            center={<span className="text-red">Part III · The Closing</span>}
+            right="Vellore Institute of Technology · 2020–2024"
+          />
+        </div>
+
+        {/* Main content */}
+        <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
+          
+          {/* Kicker */}
+          <div className="mb-8 lg:mb-10">
+            <Kicker>THE RECEIPTS · IN ORDER</Kicker>
+          </div>
+
+          {/* Hero headline */}
+          <p
+            className="font-display italic font-bold text-ink text-3xl sm:text-5xl lg:text-[4rem] leading-[1.1] tracking-[-0.02em] max-w-[1200px]"
+            style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+          >
+            Four years. <span className="text-red">Four milestones.</span>
+          </p>
+
+          {/* Horizontal timeline — 4 cells */}
+          <div className="mt-12 lg:mt-16 grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+
+            {/* Year 20 */}
+            <div>
+              <div
+                className="font-display italic font-black text-red text-5xl lg:text-[4rem] leading-none tracking-[-0.02em]"
+                style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+              >
+                20
+              </div>
+              <div className="mt-4 border-t-[1.5px] border-ink"></div>
+              <h4 className="font-display font-semibold text-ink text-lg lg:text-xl leading-tight mt-4 tracking-[-0.003em]">
+                VIT · Year One
+              </h4>
+              <p className="font-body text-soft-ink text-[13px] leading-[1.5] mt-3">
+                Computer Science, wide-eyed. First loss function that actually trained.
+              </p>
+            </div>
+
+            {/* Year 22 */}
+            <div>
+              <div
+                className="font-display italic font-black text-red text-5xl lg:text-[4rem] leading-none tracking-[-0.02em]"
+                style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+              >
+                22
+              </div>
+              <div className="mt-4 border-t-[1.5px] border-ink"></div>
+              <h4 className="font-display font-semibold text-ink text-lg lg:text-xl leading-tight mt-4 tracking-[-0.003em]">
+                Tredence · First Shot
+              </h4>
+              <p className="font-body text-soft-ink text-[13px] leading-[1.5] mt-3">
+                Clinical text classification, <span className="text-red font-bold italic">80% accuracy</span>. First real dataset, first real team.
+              </p>
+            </div>
+
+            {/* Year 23 */}
+            <div>
+              <div
+                className="font-display italic font-black text-red text-5xl lg:text-[4rem] leading-none tracking-[-0.02em]"
+                style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+              >
+                23
+              </div>
+              <div className="mt-4 border-t-[1.5px] border-ink"></div>
+              <h4 className="font-display font-semibold text-ink text-lg lg:text-xl leading-tight mt-4 tracking-[-0.003em]">
+                Three Papers Published
+              </h4>
+              <p className="font-body text-soft-ink text-[13px] leading-[1.5] mt-3">
+                Clinical text classification, Drowsiness detection, Facial clustering — <span className="text-red font-bold italic">three in a year</span>.
+              </p>
+            </div>
+
+            {/* Year 24 */}
+            <div>
+              <div
+                className="font-display italic font-black text-red text-5xl lg:text-[4rem] leading-none tracking-[-0.02em]"
+                style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+              >
+                24
+              </div>
+              <div className="mt-4 border-t-[1.5px] border-ink"></div>
+              <h4 className="font-display font-semibold text-ink text-lg lg:text-xl leading-tight mt-4 tracking-[-0.003em]">
+                Tech Mahindra · Breakthrough
+              </h4>
+              <p className="font-body text-soft-ink text-[13px] leading-[1.5] mt-3">
+                StyleGAN2 + XGBoost. <span className="text-red font-bold italic">~99% accuracy</span>. Proof I could actually do this.
+              </p>
+            </div>
+
+          </div>
+
+          {/* Bottom half: pull quote (left) + photo (right) */}
+          <div className="mt-20 lg:mt-24 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+
+            {/* LEFT: Pull quote */}
+            <div>
+              
+              <div className="mb-6 lg:mb-8">
+                <Kicker>BUT THE REAL RECEIPT</Kicker>
+              </div>
+
+              <p
+                className="font-display italic font-black text-ink text-5xl sm:text-6xl lg:text-[4.75rem] leading-[0.95] tracking-[-0.02em]"
+                style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+              >
+                <span className="text-red">The three</span><br />
+                who made<br />
+                the same leap.
+              </p>
+
+              {/* End-of-chapter block */}
+              <div className="mt-16 lg:mt-20">
+                <div className="font-mono text-[11px] uppercase tracking-[0.035em] text-red font-medium">
+                  END OF CHAPTER 01
+                </div>
+                <div className="mt-2 flex items-center gap-6 flex-wrap">
+                  <h3
+                    className="font-display italic font-black text-ink text-4xl lg:text-5xl leading-tight tracking-[-0.01em]"
+                    style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                  >
+                    Roots planted.
+                  </h3>
+                  
+                  {/* CTA button */}
+                  <Link
+                    href="#hustle"
+                    scroll={false}
+                    className="inline-flex items-center justify-center px-5 h-[46px] bg-ink text-cream font-mono text-[13px] uppercase tracking-[0.03em] font-medium hover:opacity-90 transition-opacity"
+                  >
+                    <span className="text-red">02 →</span>&nbsp;<span>THE HUSTLE</span>
+                  </Link>
+                </div>
+              </div>
+
+            </div>
+
+            {/* RIGHT: Photo + caption */}
+            <div>
+              <PhotoCard
+                src="/photos/veer%20rashi%20nandhu.png"
+                alt="Veer with two friends from VIT, class of 2024"
+                width={540}
+                height={405}
+              />
+
+              {/* Caption below photo */}
+              <div className="mt-6 max-w-[540px]">
+                <div className="font-mono text-[11px] uppercase tracking-[0.025em] text-ink font-medium">
+                  VELLORE · CLASS OF &apos;24 · THREE OF US
+                </div>
+                <p
+                  className="font-display italic font-normal text-ink text-base leading-[1.5] mt-2"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  The Liverpool crest wasn&apos;t planned. <span className="text-red font-bold italic">Neither was any of this.</span>
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
       </section>
 
       {/* ============================================================
