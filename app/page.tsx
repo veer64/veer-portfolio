@@ -326,6 +326,226 @@ export default function Home() {
           </div>
 
         </div>
+        {/* ============================================================
+            FRAME 3 (Vellore B) — The Human Stat Card
+            ============================================================ */}
+        
+        {/* TagBar */}
+        <div className="px-6 sm:px-10 lg:px-16 mt-16 lg:mt-24">
+          <TagBar
+            left={<><span className="text-ink">CHAPTER </span><span className="text-red font-medium">01</span></>}
+            center={<span className="text-red">Part II · The Sharpening</span>}
+            right="Vellore Institute of Technology · 2020–2024"
+          />
+        </div>
+
+        {/* Main content */}
+        <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
+          
+          {/* Kicker */}
+          <div className="mb-8 lg:mb-10">
+            <Kicker>THE TWO GAINS</Kicker>
+          </div>
+
+          {/* Hero headline */}
+          <p
+            className="font-display italic font-bold text-ink text-3xl sm:text-5xl lg:text-[4rem] leading-[1.1] tracking-[-0.02em] max-w-[1200px]"
+            style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+          >
+            VIT gave me <span className="text-red">two educations</span>.
+            <br />
+            One in code. One in people.
+          </p>
+
+          {/* Horizontal rule below headline */}
+          <div className="mt-12 lg:mt-16 border-t-[1.5px] border-ink"></div>
+
+          {/* Two-column layout: technical CV (left) + stat card (right) */}
+          <div className="mt-8 lg:mt-12 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+
+            {/* LEFT COLUMN — technical CV */}
+            <div>
+              
+              {/* Column headers */}
+              <div className="font-mono text-[12px] uppercase tracking-[0.035em] text-red font-bold">
+                WHAT I LEARNED
+              </div>
+              <p
+                className="font-display italic font-normal text-soft-ink text-lg lg:text-xl leading-[1.1] mt-3"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                The technical foundation.
+              </p>
+
+              {/* SUBJECTS */}
+              <div className="mt-10">
+                <div className="font-mono text-[10px] uppercase tracking-[0.025em] text-ink font-medium">
+                  SUBJECTS
+                </div>
+                <p
+                  className="font-display italic font-normal text-ink text-lg lg:text-[1.375rem] leading-[1.1] tracking-[-0.003em] mt-2"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  <span className="text-red font-bold">Machine Learning</span> · NLP · Computer Vision · Deep Learning · GenAI · Statistics
+                </p>
+              </div>
+
+              {/* STACK */}
+              <div className="mt-8">
+                <div className="font-mono text-[10px] uppercase tracking-[0.025em] text-ink font-medium">
+                  STACK
+                </div>
+                <p
+                  className="font-display italic font-normal text-ink text-lg lg:text-[1.375rem] leading-[1.1] tracking-[-0.003em] mt-2"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  Python · SQL · <span className="text-red font-bold">scikit-learn</span> · XGBoost · PyTorch · TensorFlow · OpenCV · LangChain · LangGraph · FAISS · Transformers (Hugging Face) · NLTK · spaCy
+                </p>
+              </div>
+
+              {/* SHIPPED */}
+              <div className="mt-8">
+                <div className="font-mono text-[10px] uppercase tracking-[0.025em] text-ink font-medium">
+                  SHIPPED
+                </div>
+                <p
+                  className="font-display italic font-normal text-ink text-lg lg:text-[1.375rem] leading-[1.1] tracking-[-0.003em] mt-2"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  <span className="text-red font-bold">3 research papers</span> · 2 internships · 1 RAG chatbot before the hype
+                </p>
+              </div>
+
+            </div>
+
+            {/* RIGHT COLUMN — column headers + stat card */}
+            <div>
+              
+              {/* Column headers */}
+              <div className="font-mono text-[12px] uppercase tracking-[0.035em] text-red font-bold">
+                WHAT I BECAME
+              </div>
+              <p
+                className="font-display italic font-normal text-soft-ink text-lg lg:text-xl leading-[1.1] mt-3"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                The human foundation.
+              </p>
+
+              {/* The Stat Card — dark panel with red shadow */}
+              <div className="mt-10 max-w-[560px] bg-ink shadow-[12px_12px_0_#C8102E] p-6 lg:p-7">
+                
+                {/* Header row */}
+                <div className="flex justify-between items-center">
+                  <div className="font-mono text-[10px] uppercase tracking-[0.025em] text-cream font-medium">
+                    EST. 2020 · VIT
+                  </div>
+                  <div className="font-mono text-[10px] uppercase tracking-[0.025em] text-cream font-medium">
+                    #64 · INDIA EDITION
+                  </div>
+                </div>
+
+                {/* Top white divider */}
+                <div className="mt-4 border-t border-cream"></div>
+
+                {/* Name */}
+                <h3
+                  className="font-display italic font-semibold text-cream text-3xl lg:text-4xl leading-tight mt-4 tracking-[0.01em]"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  V. Sanghavi
+                </h3>
+
+                {/* Stat line label */}
+                <div className="font-mono text-[11px] uppercase tracking-[0.03em] text-red font-medium mt-3">
+                  THE HUMAN STAT LINE
+                </div>
+
+                {/* Stat rows */}
+                <div className="mt-2">
+                  
+                  {/* Row 1: STATES OF INDIA → 29 (red) */}
+                  <div className="flex justify-between items-center py-3 border-b border-cream/60">
+                    <div className="font-mono text-[11px] uppercase tracking-[0.025em] text-cream font-medium">
+                      STATES OF INDIA
+                    </div>
+                    <div
+                      className="font-display italic font-bold text-red text-3xl lg:text-4xl leading-none tracking-[-0.01em]"
+                      style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                    >
+                      29
+                    </div>
+                  </div>
+
+                  {/* Row 2: YEARS IN VELLORE → 04 (cream) */}
+                  <div className="flex justify-between items-center py-3 border-b border-cream/60">
+                    <div className="font-mono text-[11px] uppercase tracking-[0.025em] text-cream font-medium">
+                      YEARS IN VELLORE
+                    </div>
+                    <div
+                      className="font-display italic font-bold text-cream text-3xl lg:text-4xl leading-none tracking-[-0.01em]"
+                      style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                    >
+                      04
+                    </div>
+                  </div>
+
+                  {/* Row 3: MIDNIGHT MESS DEBATES → ∞ (red) */}
+                  <div className="flex justify-between items-center py-3 border-b border-cream/60">
+                    <div className="font-mono text-[11px] uppercase tracking-[0.025em] text-cream font-medium">
+                      MIDNIGHT MESS DEBATES
+                    </div>
+                    <div
+                      className="font-display italic font-bold text-red text-3xl lg:text-4xl leading-none tracking-[-0.01em]"
+                      style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                    >
+                      ∞
+                    </div>
+                  </div>
+
+                  {/* Row 4: NIGHTS IN A 6-BED ROOM → 730 (cream) */}
+                  <div className="flex justify-between items-center py-3 border-b border-cream/60">
+                    <div className="font-mono text-[11px] uppercase tracking-[0.025em] text-cream font-medium">
+                      NIGHTS IN A 6-BED ROOM
+                    </div>
+                    <div
+                      className="font-display italic font-bold text-cream text-3xl lg:text-4xl leading-none tracking-[-0.01em]"
+                      style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                    >
+                      730
+                    </div>
+                  </div>
+
+                  {/* Row 5: LIVERPOOL MATCHES WATCHED → every one (cream, smaller) */}
+                  <div className="flex justify-between items-center py-3 border-b border-cream/60">
+                    <div className="font-mono text-[11px] uppercase tracking-[0.025em] text-cream font-medium">
+                      LIVERPOOL MATCHES WATCHED
+                    </div>
+                    <div
+                      className="font-display italic font-normal text-cream text-xl lg:text-[1.375rem] leading-none"
+                      style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                    >
+                      every one
+                    </div>
+                  </div>
+
+                </div>
+
+                {/* Footer */}
+                <p
+                  className="font-display italic font-normal text-cream text-sm leading-[1.4] mt-4"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  <span className="text-red">Total</span>: Roommates from Agra, lab partners from Kerala, teammates from the Northeast.
+                </p>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
       </section>
 
       {/* ============================================================
