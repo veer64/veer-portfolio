@@ -723,11 +723,254 @@ export default function Home() {
       </section>
 
       {/* ============================================================
-          SECTION 2 — HUSTLE (placeholder)
+          SECTION 2 — HUSTLE · Frame 1: The Scoreboard
           ============================================================ */}
       <section id="hustle" className="scroll-mt-16">
+        
+        {/* TagBar */}
+        <div className="px-6 sm:px-10 lg:px-16">
+          <TagBar
+            left={<><span className="text-ink">CHAPTER </span><span className="text-red font-medium">02</span></>}
+            center={<span className="text-red">The Internship Years</span>}
+            right="Bangalore · Pune · NYC · 2022–2025"
+          />
+        </div>
+
+        {/* Main content */}
         <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
-          <Kicker>SECTION 2 — HUSTLE · placeholder</Kicker>
+
+          {/* Kicker */}
+          <div className="mb-8 lg:mb-10">
+            <Kicker>WHERE IT GOT REAL</Kicker>
+          </div>
+
+          {/* Headline composition: 02 + Hustle / & receipts */}
+          <div className="relative">
+            <div className="flex items-start gap-4 lg:gap-8">
+              <span 
+                className="font-display italic font-black text-red text-[6rem] sm:text-[9rem] lg:text-[7.5rem] leading-[0.85] tracking-[-0.05em]"
+                style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+              >
+                02
+              </span>
+              <span 
+                className="font-display italic font-black text-ink text-[3rem] sm:text-[4.5rem] lg:text-[4.75rem] leading-[1] tracking-[-0.03em] mt-2 lg:mt-4"
+                style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+              >
+                Hustle
+              </span>
+            </div>
+            
+            <div className="ml-[6.5rem] lg:ml-[10rem] mt-2 lg:mt-3">
+              <div className="w-[40px] lg:w-[50px] h-[3px] lg:h-[3.5px] bg-red mb-2 lg:mb-3" aria-hidden="true"></div>
+              <span 
+                className="font-display italic font-black text-ink text-[3rem] sm:text-[4.5rem] lg:text-[4.75rem] leading-[1] tracking-[-0.03em]"
+                style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+              >
+                &amp; receipts
+              </span>
+            </div>
+          </div>
+
+          {/* THE SCOREBOARD — dark panel */}
+          <div className="mt-12 lg:mt-16 bg-ink shadow-[12px_12px_0_#C8102E] p-6 lg:p-8">
+
+            {/* Header row */}
+            <div className="flex justify-between items-start gap-4 flex-wrap">
+              <h3
+                className="font-display italic font-black text-cream text-2xl lg:text-[2rem] leading-tight tracking-[-0.005em]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                The <span className="text-red">Scoreboard</span>
+              </h3>
+              <div className="text-right font-mono text-[10px] uppercase tracking-[0.025em] text-cream font-medium leading-[1.5]">
+                ISSUE NO. 02 · THE HUSTLE<br />
+                <span className="text-red">SEASON LINE · 2022–2025</span>
+              </div>
+            </div>
+
+            {/* Top horizontal divider */}
+            <div className="mt-5 lg:mt-6 border-t border-cream"></div>
+
+            {/* Three columns */}
+            <div className="mt-5 lg:mt-6 grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-0 md:divide-x md:divide-cream/40">
+
+              {/* Column 1: Tredence */}
+              <div className="md:px-6 first:md:pl-0">
+                <div className="font-mono text-[9px] uppercase tracking-[0.025em] text-red font-medium">— 01 OF 03</div>
+                <h4
+                  className="font-display italic font-black text-cream text-[1.625rem] leading-tight tracking-[-0.005em] mt-2"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  Tredence
+                </h4>
+                <div className="font-mono text-[10px] uppercase tracking-[0.02em] text-red font-medium mt-1">DATA SCIENCE INTERN</div>
+
+                {/* Metadata grid */}
+                <dl className="mt-5 space-y-2">
+                  <div className="flex gap-4">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium min-w-[60px]">WHERE</dt>
+                    <dd className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium">Remote · India</dd>
+                  </div>
+                  <div className="flex gap-4">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium min-w-[60px]">WHEN</dt>
+                    <dd className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium">Dec &apos;22 → Apr &apos;23</dd>
+                  </div>
+                  <div className="flex gap-4">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium min-w-[60px]">DOMAIN</dt>
+                    <dd className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium">Clinical NLP</dd>
+                  </div>
+                  <div className="flex gap-4">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium min-w-[60px]">STACK</dt>
+                    <dd className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium">Python · scikit-learn · SFS · NLTK · SpaCy</dd>
+                  </div>
+                </dl>
+
+                {/* Mini divider */}
+                <div className="mt-5 border-t border-cream/60"></div>
+
+                {/* Headline + big stat */}
+                <div className="mt-3">
+                  <div className="font-mono text-[9px] uppercase tracking-[0.025em] text-cream font-medium">HEADLINE</div>
+                  <div
+                    className="font-display italic font-black text-red text-4xl lg:text-[2.25rem] leading-tight tracking-[-0.005em] mt-2"
+                    style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                  >
+                    80%
+                  </div>
+                  <p className="font-body italic text-cream text-[12px] leading-[1.5] mt-2">
+                    classification accuracy. First paper published.
+                  </p>
+                </div>
+              </div>
+
+              {/* Column 2: Tech Mahindra */}
+              <div className="md:px-6">
+                <div className="font-mono text-[9px] uppercase tracking-[0.025em] text-red font-medium">— 02 OF 03</div>
+                <h4
+                  className="font-display italic font-black text-cream text-[1.625rem] leading-tight tracking-[-0.005em] mt-2"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  Tech Mahindra
+                </h4>
+                <div className="font-mono text-[10px] uppercase tracking-[0.02em] text-red font-medium mt-1">AI INTERN</div>
+
+                <dl className="mt-5 space-y-2">
+                  <div className="flex gap-4">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium min-w-[60px]">WHERE</dt>
+                    <dd className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium">Pune · On-Site</dd>
+                  </div>
+                  <div className="flex gap-4">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium min-w-[60px]">WHEN</dt>
+                    <dd className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium">Jan &apos;24 → Jul &apos;24</dd>
+                  </div>
+                  <div className="flex gap-4">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium min-w-[60px]">DOMAIN</dt>
+                    <dd className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium">GenAI · CV</dd>
+                  </div>
+                  <div className="flex gap-4">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium min-w-[60px]">STACK</dt>
+                    <dd className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium">StyleGAN2 · XGBoost · ANN</dd>
+                  </div>
+                </dl>
+
+                <div className="mt-5 border-t border-cream/60"></div>
+
+                <div className="mt-3">
+                  <div className="font-mono text-[9px] uppercase tracking-[0.025em] text-cream font-medium">HEADLINE</div>
+                  <div
+                    className="font-display italic font-black text-red text-4xl lg:text-[2.25rem] leading-tight tracking-[-0.005em] mt-2"
+                    style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                  >
+                    ~99%
+                  </div>
+                  <p className="font-body italic text-cream text-[12px] leading-[1.5] mt-2">
+                    synthetic face detection. Bravo Award.
+                  </p>
+                </div>
+              </div>
+
+              {/* Column 3: New York Life */}
+              <div className="md:px-6 last:md:pr-0">
+                <div className="font-mono text-[9px] uppercase tracking-[0.025em] text-red font-medium">— 03 OF 03</div>
+                <h4
+                  className="font-display italic font-black text-cream text-[1.625rem] leading-tight tracking-[-0.005em] mt-2"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  New York Life
+                </h4>
+                <div className="font-mono text-[10px] uppercase tracking-[0.02em] text-red font-medium mt-1">DATA SCIENCE INTERN</div>
+
+                <dl className="mt-5 space-y-2">
+                  <div className="flex gap-4">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium min-w-[60px]">WHERE</dt>
+                    <dd className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium">New York, NY</dd>
+                  </div>
+                  <div className="flex gap-4">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium min-w-[60px]">WHEN</dt>
+                    <dd className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium">May &apos;25 → Aug &apos;25</dd>
+                  </div>
+                  <div className="flex gap-4">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium min-w-[60px]">DOMAIN</dt>
+                    <dd className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium">Multi-modal RAG</dd>
+                  </div>
+                  <div className="flex gap-4">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium min-w-[60px]">STACK</dt>
+                    <dd className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium">ColQwen2 · Amazon Titan V2 · OpenSearch</dd>
+                  </div>
+                </dl>
+
+                <div className="mt-5 border-t border-cream/60"></div>
+
+                <div className="mt-3">
+                  <div className="font-mono text-[9px] uppercase tracking-[0.025em] text-cream font-medium">HEADLINE</div>
+                  <div
+                    className="font-display italic font-black text-red text-4xl lg:text-[2.25rem] leading-tight tracking-[-0.005em] mt-2"
+                    style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                  >
+                    +15%
+                  </div>
+                  <p className="font-body italic text-cream text-[12px] leading-[1.5] mt-2">
+                    recall. −800ms latency. No precision drop.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+
+            {/* Bottom divider */}
+            <div className="mt-6 lg:mt-8 border-t border-cream"></div>
+
+            {/* Footer row */}
+            <div className="mt-3 flex justify-between items-center gap-4 flex-wrap">
+              <p className="font-mono text-[10px] uppercase tracking-[0.05em] text-cream font-medium">
+                <span className="text-red">Total Output</span>&nbsp;&nbsp;2 Papers · 1 Bravo Award · 1 Retriever in Prod
+              </p>
+              <p className="font-mono italic text-[10px] uppercase tracking-[0.02em] text-cream font-normal">
+                — V. SANGHAVI, BOX SCORE
+              </p>
+            </div>
+
+          </div>
+
+          {/* Bottom transition section */}
+          <div className="mt-12 lg:mt-16 flex justify-between items-center gap-6 flex-wrap">
+            <p
+              className="font-display italic font-normal text-soft-ink text-base lg:text-[1.0625rem] leading-[1.5] max-w-[600px]"
+              style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+            >
+              Each one earned its own page. <span className="text-red font-bold italic">Turn the page</span> for the long reads.
+            </p>
+            
+            <Link
+              href="#hustle-nyl-1"
+              scroll={false}
+              className="inline-flex items-center justify-center px-6 h-[50px] bg-ink text-cream font-mono text-[10px] uppercase tracking-[0.05em] font-medium hover:opacity-90 transition-opacity"
+            >
+              <span className="text-red">↓</span>&nbsp;&nbsp;SCROLL FOR THE LONG READS
+            </Link>
+          </div>
+
         </div>
       </section>
 
