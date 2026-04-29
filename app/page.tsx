@@ -238,6 +238,94 @@ export default function Home() {
 
           </div>
         </div>
+        {/* ============================================================
+            FRAME 2 (Vellore A) — Sophomore vs. Senior
+            ============================================================ */}
+        
+        {/* TagBar */}
+        <div className="px-6 sm:px-10 lg:px-16 mt-16 lg:mt-24">
+          <TagBar
+            left={<><span className="text-ink">CHAPTER </span><span className="text-red font-medium">01</span></>}
+            center={<span className="text-red">Part II · The Sharpening</span>}
+            right="Vellore Institute of Technology · 2020–2024"
+          />
+        </div>
+
+        {/* Main content */}
+        <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
+          
+          {/* Kicker */}
+          <div className="mb-8 lg:mb-10">
+            <Kicker>FOUR YEARS OF VELLORE</Kicker>
+          </div>
+
+          {/* Hero statement headline */}
+          <p
+            className="font-display italic font-normal text-ink text-3xl sm:text-5xl lg:text-[4rem] leading-[1.1] tracking-[-0.02em] max-w-[1200px]"
+            style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+          >
+            Arrived as an 18-year-old with a basketball. Left with{' '}
+            <span className="text-red font-bold">three papers</span>,{' '}
+            <span className="text-red font-bold">two internships</span>, and a builder&apos;s instinct.
+          </p>
+
+          {/* Two-photo comparison grid */}
+          <div className="mt-16 lg:mt-20 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+
+            {/* Sophomore card */}
+            <div>
+              <PhotoCard
+                src="/photos/vit%20friends%20sophomore.png"
+                alt="VIT friends, sophomore year (2022)"
+                width={540}
+                height={400}
+                label="2022 · SOPHOMORE"
+              />
+              
+              {/* Caption rule + label + body */}
+              <div className="mt-6 max-w-[540px]">
+                <div className="border-t-[1.5px] border-ink"></div>
+                <div className="font-mono text-[10px] uppercase tracking-[0.05em] text-red font-medium mt-3">
+                  WHO I ARRIVED AS
+                </div>
+                <p
+                  className="font-display italic font-normal text-ink text-lg leading-[1.3] mt-2"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  An 18-year-old from Pune with a basketball, a laptop, and{' '}
+                  <span className="text-red font-bold">no idea</span> what he was doing yet.
+                </p>
+              </div>
+            </div>
+
+            {/* Senior card */}
+            <div>
+              <PhotoCard
+                src="/photos/vit%20friends%20senior%20year.png"
+                alt="VIT friends, senior year (2024)"
+                width={540}
+                height={400}
+                label="2024 · SENIOR"
+              />
+              
+              {/* Caption rule + label + body */}
+              <div className="mt-6 max-w-[540px]">
+                <div className="border-t-[1.5px] border-ink"></div>
+                <div className="font-mono text-[10px] uppercase tracking-[0.05em] text-red font-medium mt-3">
+                  WHO I LEFT AS
+                </div>
+                <p
+                  className="font-display italic font-normal text-ink text-lg leading-[1.3] mt-2"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  A builder. <span className="text-red font-bold italic">Three publications</span> in. Two internships shipped. Ready for the US.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
       </section>
 
       {/* ============================================================
