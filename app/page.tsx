@@ -3,7 +3,9 @@ import Kicker from '@/components/Kicker';
 import Link from 'next/link';
 import PhotoCard from '@/components/PhotoCard';
 import Image from 'next/image';
-
+import { ModalityCard, DualEncoderAnimation, DynamicCutoffAnimation, OverlapVennAnimation } from '@/components/HustleAnimations';
+import { ScannerFace, ScrollFadeIn, PipelineDemo, FlickerNumber } from '@/components/TechMahindraAnimations';
+import { TredencePipelineDemo } from '@/components/TredenceAnimations';
 export default function Home() {
   return (
     <>
@@ -75,7 +77,7 @@ export default function Home() {
 
               </div>
 
-              {/* CTA button — now an anchor link to #roots */}
+              {/* CTA button — anchor link to #roots */}
               <Link
                 href="#roots"
                 scroll={false}
@@ -192,12 +194,10 @@ export default function Home() {
               {/* Pull quote panel */}
               <div className="mt-10 lg:mt-14 max-w-[670px]">
                 
-                {/* IN ONE LINE kicker */}
                 <div className="mb-4 lg:mb-6">
                   <Kicker>IN ONE LINE</Kicker>
                 </div>
 
-                {/* The quote */}
                 <p
                   className="font-display italic font-normal text-ink text-2xl sm:text-3xl lg:text-[2rem] leading-[1.25] tracking-[-0.005em]"
                   style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
@@ -205,7 +205,6 @@ export default function Home() {
                   My brother put a <span className="text-red font-bold">basketball</span> in my hand and a dataset on my screen. I never stopped dribbling either one.
                 </p>
 
-                {/* Red rule + dedication */}
                 <div className="mt-6 w-[99px] h-[3px] bg-red" aria-hidden="true"></div>
                 <p className="font-mono text-[11px] uppercase tracking-[0.03em] text-ink font-medium mt-3">
                   — FOR <span className="text-red">NISHANT</span>
@@ -227,7 +226,6 @@ export default function Home() {
                 caption={"NISHANT · VEER · KASHMIR · ~2010"}
               />
 
-              {/* Caption body — "The first person..." in italic Fraunces with red emphasis */}
               <p
                 className="font-display italic font-normal text-ink text-base lg:text-[1rem] leading-[1.4] mt-3 max-w-[520px]"
                 style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
@@ -239,11 +237,11 @@ export default function Home() {
 
           </div>
         </div>
+
         {/* ============================================================
             FRAME 2 (Vellore A) — Sophomore vs. Senior
             ============================================================ */}
         
-        {/* TagBar */}
         <div className="px-6 sm:px-10 lg:px-16 mt-16 lg:mt-24">
           <TagBar
             left={<><span className="text-ink">CHAPTER </span><span className="text-red font-medium">01</span></>}
@@ -252,15 +250,12 @@ export default function Home() {
           />
         </div>
 
-        {/* Main content */}
         <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
           
-          {/* Kicker */}
           <div className="mb-8 lg:mb-10">
             <Kicker>FOUR YEARS OF VELLORE</Kicker>
           </div>
 
-          {/* Hero statement headline */}
           <p
             className="font-display italic font-normal text-ink text-3xl sm:text-5xl lg:text-[4rem] leading-[1.1] tracking-[-0.02em] max-w-[1200px]"
             style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
@@ -270,10 +265,8 @@ export default function Home() {
             <span className="text-red font-bold">two internships</span>, and a builder&apos;s instinct.
           </p>
 
-          {/* Two-photo comparison grid */}
           <div className="mt-16 lg:mt-20 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
 
-            {/* Sophomore card */}
             <div>
               <PhotoCard
                 src="/photos/vit%20friends%20sophomore.png"
@@ -283,7 +276,6 @@ export default function Home() {
                 label="2022 · SOPHOMORE"
               />
               
-              {/* Caption rule + label + body */}
               <div className="mt-6 max-w-[540px]">
                 <div className="border-t-[1.5px] border-ink"></div>
                 <div className="font-mono text-[10px] uppercase tracking-[0.05em] text-red font-medium mt-3">
@@ -299,7 +291,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Senior card */}
             <div>
               <PhotoCard
                 src="/photos/vit%20friends%20senior%20year.png"
@@ -309,7 +300,6 @@ export default function Home() {
                 label="2024 · SENIOR"
               />
               
-              {/* Caption rule + label + body */}
               <div className="mt-6 max-w-[540px]">
                 <div className="border-t-[1.5px] border-ink"></div>
                 <div className="font-mono text-[10px] uppercase tracking-[0.05em] text-red font-medium mt-3">
@@ -327,11 +317,11 @@ export default function Home() {
           </div>
 
         </div>
+
         {/* ============================================================
             FRAME 3 (Vellore B) — The Human Stat Card
             ============================================================ */}
         
-        {/* TagBar */}
         <div className="px-6 sm:px-10 lg:px-16 mt-16 lg:mt-24">
           <TagBar
             left={<><span className="text-ink">CHAPTER </span><span className="text-red font-medium">01</span></>}
@@ -340,15 +330,12 @@ export default function Home() {
           />
         </div>
 
-        {/* Main content */}
         <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
           
-          {/* Kicker */}
           <div className="mb-8 lg:mb-10">
             <Kicker>THE TWO GAINS</Kicker>
           </div>
 
-          {/* Hero headline */}
           <p
             className="font-display italic font-bold text-ink text-3xl sm:text-5xl lg:text-[4rem] leading-[1.1] tracking-[-0.02em] max-w-[1200px]"
             style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
@@ -358,16 +345,12 @@ export default function Home() {
             One in code. One in people.
           </p>
 
-          {/* Horizontal rule below headline */}
           <div className="mt-12 lg:mt-16 border-t-[1.5px] border-ink"></div>
 
-          {/* Two-column layout: technical CV (left) + stat card (right) */}
           <div className="mt-8 lg:mt-12 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
 
-            {/* LEFT COLUMN — technical CV */}
             <div>
               
-              {/* Column headers */}
               <div className="font-mono text-[12px] uppercase tracking-[0.035em] text-red font-bold">
                 WHAT I LEARNED
               </div>
@@ -378,7 +361,6 @@ export default function Home() {
                 The technical foundation.
               </p>
 
-              {/* SUBJECTS */}
               <div className="mt-10">
                 <div className="font-mono text-[10px] uppercase tracking-[0.025em] text-ink font-medium">
                   SUBJECTS
@@ -391,7 +373,6 @@ export default function Home() {
                 </p>
               </div>
 
-              {/* STACK */}
               <div className="mt-8">
                 <div className="font-mono text-[10px] uppercase tracking-[0.025em] text-ink font-medium">
                   STACK
@@ -404,7 +385,6 @@ export default function Home() {
                 </p>
               </div>
 
-              {/* SHIPPED */}
               <div className="mt-8">
                 <div className="font-mono text-[10px] uppercase tracking-[0.025em] text-ink font-medium">
                   SHIPPED
@@ -419,10 +399,8 @@ export default function Home() {
 
             </div>
 
-            {/* RIGHT COLUMN — column headers + stat card */}
             <div>
               
-              {/* Column headers */}
               <div className="font-mono text-[12px] uppercase tracking-[0.035em] text-red font-bold">
                 WHAT I BECAME
               </div>
@@ -433,10 +411,8 @@ export default function Home() {
                 The human foundation.
               </p>
 
-              {/* The Stat Card — dark panel with red shadow */}
               <div className="mt-10 max-w-[560px] bg-ink shadow-[12px_12px_0_#C8102E] p-6 lg:p-7">
                 
-                {/* Header row */}
                 <div className="flex justify-between items-center">
                   <div className="font-mono text-[10px] uppercase tracking-[0.025em] text-cream font-medium">
                     EST. 2020 · VIT
@@ -446,10 +422,8 @@ export default function Home() {
                   </div>
                 </div>
 
-                {/* Top white divider */}
                 <div className="mt-4 border-t border-cream"></div>
 
-                {/* Name */}
                 <h3
                   className="font-display italic font-semibold text-cream text-3xl lg:text-4xl leading-tight mt-4 tracking-[0.01em]"
                   style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
@@ -457,15 +431,12 @@ export default function Home() {
                   V. Sanghavi
                 </h3>
 
-                {/* Stat line label */}
                 <div className="font-mono text-[11px] uppercase tracking-[0.03em] text-red font-medium mt-3">
                   THE HUMAN STAT LINE
                 </div>
 
-                {/* Stat rows */}
                 <div className="mt-2">
                   
-                  {/* Row 1: STATES OF INDIA → 29 (red) */}
                   <div className="flex justify-between items-center py-3 border-b border-cream/60">
                     <div className="font-mono text-[11px] uppercase tracking-[0.025em] text-cream font-medium">
                       STATES OF INDIA
@@ -478,7 +449,6 @@ export default function Home() {
                     </div>
                   </div>
 
-                  {/* Row 2: YEARS IN VELLORE → 04 (cream) */}
                   <div className="flex justify-between items-center py-3 border-b border-cream/60">
                     <div className="font-mono text-[11px] uppercase tracking-[0.025em] text-cream font-medium">
                       YEARS IN VELLORE
@@ -491,7 +461,6 @@ export default function Home() {
                     </div>
                   </div>
 
-                  {/* Row 3: MIDNIGHT MESS DEBATES → ∞ (red) */}
                   <div className="flex justify-between items-center py-3 border-b border-cream/60">
                     <div className="font-mono text-[11px] uppercase tracking-[0.025em] text-cream font-medium">
                       MIDNIGHT MESS DEBATES
@@ -504,7 +473,6 @@ export default function Home() {
                     </div>
                   </div>
 
-                  {/* Row 4: NIGHTS IN A 6-BED ROOM → 730 (cream) */}
                   <div className="flex justify-between items-center py-3 border-b border-cream/60">
                     <div className="font-mono text-[11px] uppercase tracking-[0.025em] text-cream font-medium">
                       NIGHTS IN A 6-BED ROOM
@@ -517,7 +485,6 @@ export default function Home() {
                     </div>
                   </div>
 
-                  {/* Row 5: LIVERPOOL MATCHES WATCHED → every one (cream, smaller) */}
                   <div className="flex justify-between items-center py-3 border-b border-cream/60">
                     <div className="font-mono text-[11px] uppercase tracking-[0.025em] text-cream font-medium">
                       LIVERPOOL MATCHES WATCHED
@@ -532,7 +499,6 @@ export default function Home() {
 
                 </div>
 
-                {/* Footer */}
                 <p
                   className="font-display italic font-normal text-cream text-sm leading-[1.4] mt-4"
                   style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
@@ -547,11 +513,11 @@ export default function Home() {
           </div>
 
         </div>
+
         {/* ============================================================
             FRAME 4 (Closing) — Four-year timeline + receipt + handoff
             ============================================================ */}
         
-        {/* TagBar */}
         <div className="px-6 sm:px-10 lg:px-16 mt-16 lg:mt-24">
           <TagBar
             left={<><span className="text-ink">CHAPTER </span><span className="text-red font-medium">01</span></>}
@@ -560,15 +526,12 @@ export default function Home() {
           />
         </div>
 
-        {/* Main content */}
         <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
           
-          {/* Kicker */}
           <div className="mb-8 lg:mb-10">
             <Kicker>THE RECEIPTS · IN ORDER</Kicker>
           </div>
 
-          {/* Hero headline */}
           <p
             className="font-display italic font-bold text-ink text-3xl sm:text-5xl lg:text-[4rem] leading-[1.1] tracking-[-0.02em] max-w-[1200px]"
             style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
@@ -576,10 +539,8 @@ export default function Home() {
             Four years. <span className="text-red">Four milestones.</span>
           </p>
 
-          {/* Horizontal timeline — 4 cells */}
           <div className="mt-12 lg:mt-16 grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
 
-            {/* Year 20 */}
             <div>
               <div
                 className="font-display italic font-black text-red text-5xl lg:text-[4rem] leading-none tracking-[-0.02em]"
@@ -596,7 +557,6 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Year 22 */}
             <div>
               <div
                 className="font-display italic font-black text-red text-5xl lg:text-[4rem] leading-none tracking-[-0.02em]"
@@ -613,7 +573,6 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Year 23 */}
             <div>
               <div
                 className="font-display italic font-black text-red text-5xl lg:text-[4rem] leading-none tracking-[-0.02em]"
@@ -630,7 +589,6 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Year 24 */}
             <div>
               <div
                 className="font-display italic font-black text-red text-5xl lg:text-[4rem] leading-none tracking-[-0.02em]"
@@ -649,10 +607,8 @@ export default function Home() {
 
           </div>
 
-          {/* Bottom half: pull quote (left) + photo (right) */}
           <div className="mt-20 lg:mt-24 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
 
-            {/* LEFT: Pull quote */}
             <div>
               
               <div className="mb-6 lg:mb-8">
@@ -668,7 +624,6 @@ export default function Home() {
                 the same leap.
               </p>
 
-              {/* End-of-chapter block */}
               <div className="mt-16 lg:mt-20">
                 <div className="font-mono text-[11px] uppercase tracking-[0.035em] text-red font-medium">
                   END OF CHAPTER 01
@@ -681,7 +636,6 @@ export default function Home() {
                     Roots planted.
                   </h3>
                   
-                  {/* CTA button */}
                   <Link
                     href="#hustle"
                     scroll={false}
@@ -694,7 +648,6 @@ export default function Home() {
 
             </div>
 
-            {/* RIGHT: Photo + caption */}
             <div>
               <PhotoCard
                 src="/photos/veer%20rashi%20nandhu.png"
@@ -703,7 +656,6 @@ export default function Home() {
                 height={405}
               />
 
-              {/* Caption below photo */}
               <div className="mt-6 max-w-[540px]">
                 <div className="font-mono text-[11px] uppercase tracking-[0.025em] text-ink font-medium">
                   VELLORE · CLASS OF &apos;24 · THREE OF US
@@ -728,7 +680,6 @@ export default function Home() {
           ============================================================ */}
       <section id="hustle" className="scroll-mt-16">
         
-        {/* TagBar */}
         <div className="px-6 sm:px-10 lg:px-16">
           <TagBar
             left={<><span className="text-ink">CHAPTER </span><span className="text-red font-medium">02</span></>}
@@ -737,10 +688,8 @@ export default function Home() {
           />
         </div>
 
-        {/* Main content */}
         <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
 
-          {/* Kicker */}
           <div className="mb-8 lg:mb-10">
             <Kicker>WHERE IT GOT REAL</Kicker>
           </div>
@@ -776,7 +725,6 @@ export default function Home() {
           {/* THE SCOREBOARD — dark panel */}
           <div className="mt-12 lg:mt-16 bg-ink shadow-[12px_12px_0_#C8102E] p-6 lg:p-8">
 
-            {/* Header row */}
             <div className="flex justify-between items-start gap-4 flex-wrap">
               <h3
                 className="font-display italic font-black text-cream text-2xl lg:text-[2rem] leading-tight tracking-[-0.005em]"
@@ -790,10 +738,8 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Top horizontal divider */}
             <div className="mt-5 lg:mt-6 border-t border-cream"></div>
 
-            {/* Three columns */}
             <div className="mt-5 lg:mt-6 grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-0 md:divide-x md:divide-cream/40">
 
               {/* Column 1: Tredence */}
@@ -807,7 +753,6 @@ export default function Home() {
                 </h4>
                 <div className="font-mono text-[10px] uppercase tracking-[0.02em] text-red font-medium mt-1">DATA SCIENCE INTERN</div>
 
-                {/* Metadata grid */}
                 <dl className="mt-5 space-y-2">
                   <div className="flex gap-4">
                     <dt className="font-mono text-[10px] uppercase tracking-[0.02em] text-cream font-medium min-w-[60px]">WHERE</dt>
@@ -827,10 +772,8 @@ export default function Home() {
                   </div>
                 </dl>
 
-                {/* Mini divider */}
                 <div className="mt-5 border-t border-cream/60"></div>
 
-                {/* Headline + big stat */}
                 <div className="mt-3">
                   <div className="font-mono text-[9px] uppercase tracking-[0.025em] text-cream font-medium">HEADLINE</div>
                   <div
@@ -939,10 +882,8 @@ export default function Home() {
 
             </div>
 
-            {/* Bottom divider */}
             <div className="mt-6 lg:mt-8 border-t border-cream"></div>
 
-            {/* Footer row */}
             <div className="mt-3 flex justify-between items-center gap-4 flex-wrap">
               <p className="font-mono text-[10px] uppercase tracking-[0.05em] text-cream font-medium">
                 <span className="text-red">Total Output</span>&nbsp;&nbsp;2 Papers · 1 Bravo Award · 1 Retriever in Prod
@@ -954,7 +895,7 @@ export default function Home() {
 
           </div>
 
-          {/* Bottom transition section */}
+          {/* Bottom transition */}
           <div className="mt-12 lg:mt-16 flex justify-between items-center gap-6 flex-wrap">
             <p
               className="font-display italic font-normal text-soft-ink text-base lg:text-[1.0625rem] leading-[1.5] max-w-[600px]"
@@ -964,7 +905,7 @@ export default function Home() {
             </p>
             
             <Link
-              href="#hustle-nyl-1"
+              href="#hustle-nyl"
               scroll={false}
               className="inline-flex items-center justify-center px-6 h-[50px] bg-ink text-cream font-mono text-[10px] uppercase tracking-[0.05em] font-medium hover:opacity-90 transition-opacity"
             >
@@ -973,156 +914,555 @@ export default function Home() {
           </div>
 
         </div>
-        {/* ============================================================
-            HUSTLE FRAME 2 — NY Life Pt I: The System
+
+       {/* ============================================================
+            HUSTLE FRAME — NY Life · The Retrieval Engine
+            (replaces previous NYL Pt I + Pt II)
             ============================================================ */}
         
-        {/* Anchor target for the "↓ SCROLL FOR THE LONG READS" CTA above */}
-        <div id="hustle-nyl-1" className="scroll-mt-16"></div>
+        <div id="hustle-nyl" className="scroll-mt-16"></div>
 
         {/* TagBar */}
         <div className="px-6 sm:px-10 lg:px-16 mt-16 lg:mt-24">
           <TagBar
             left={<><span className="text-ink">Feature </span><span className="text-red font-medium">01</span><span className="text-ink"> of 03</span></>}
-            center={<span className="text-red">New York Life · Part I · The System</span>}
+            center={<span className="text-red">New York Life · The Retrieval Engine</span>}
             right="NYC · SUMMER 2025"
           />
         </div>
 
         {/* Main content */}
-        <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
+        <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16 max-w-[1400px] mx-auto space-y-24 lg:space-y-32">
 
-          {/* Kicker */}
-          <div className="mb-8 lg:mb-10">
-            <Kicker>THE FIRST LONG READ</Kicker>
-          </div>
-
-          {/* Header row: hero headline (left) + intro paragraph (right) */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
-
-            {/* Hero headline — spans 7 columns on desktop */}
-            <div className="lg:col-span-7">
-              <h2
-                className="font-display italic font-black text-ink text-4xl sm:text-6xl lg:text-[4.75rem] leading-[1.05] tracking-[-0.025em]"
-                style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
-              >
-                Teaching a retriever<br />
-                to see <span className="text-red">and</span> read<br />
-                at the same time.
-              </h2>
+          {/* HERO */}
+          <section>
+            <div className="mb-10 lg:mb-12">
+              <Kicker>THE FIRST LONG READ</Kicker>
             </div>
 
-            {/* Intro paragraph — spans 5 columns on desktop */}
-            <div className="lg:col-span-5 lg:pt-6">
-              <p
-                className="font-display italic font-normal text-ink text-base lg:text-lg leading-[1.55] tracking-[-0.003em] max-w-[500px]"
-                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
-              >
-                Insurance PDFs are <span className="text-red font-bold not-italic">messy</span> — dense text, charts, forms, stamped scans. A text-only retriever misses the visual stuff. A vision-only one forgets the words. <span className="text-red font-bold">So I built one that does both</span>, and an evaluation harness to prove it.
-              </p>
-            </div>
-
-          </div>
-
-          {/* The diagram (SVG) */}
-          <div className="mt-12 lg:mt-16">
-            <Image
-              src="/photos/nyl-retrieval-diagram.svg"
-              alt="Retrieval engine architecture — query splits into vision encoder (ColQwen2) and text encoder (Titan V2) branches, scores interpolate, dynamic cut selects top-K pages"
-              width={1380}
-              height={502}
-              className="w-full h-auto"
-            />
-          </div>
-
-          {/* Legend strip — A/B/C/D descriptions */}
-          <div className="mt-8 lg:mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10 border-t-[1.5px] border-ink pt-6 lg:pt-8">
-
-            {/* A — PARALLEL, NOT STACKED */}
-            <div>
-              <div className="flex items-center gap-3 mb-3">
-                <div className="w-7 h-7 rounded-full bg-red flex items-center justify-center">
-                  <span className="font-display italic font-black text-cream text-base leading-none" style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}>A</span>
-                </div>
-                <div className="font-mono text-[10px] uppercase tracking-[0.04em] text-ink font-semibold">
-                  PARALLEL, NOT STACKED
-                </div>
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+              <div className="lg:col-span-8">
+                <h2
+                  className="font-display italic font-bold text-ink text-4xl sm:text-6xl lg:text-[4.5rem] leading-[1.05] tracking-[-0.02em]"
+                  style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                >
+                  Teaching a retriever to <span className="text-red italic">see</span> and <span className="text-red italic">read</span> at the same time.
+                </h2>
               </div>
-              <p
-                className="font-display italic font-normal text-ink text-[14px] leading-[1.45]"
-                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
-              >
-                Two encoders, one query, running in <span className="text-red font-bold">parallel</span>. Each produces its own per-page score.
-              </p>
-            </div>
 
-            {/* B — INTERPOLATED, NOT CONCATENATED */}
-            <div>
-              <div className="flex items-center gap-3 mb-3">
-                <div className="w-7 h-7 rounded-full bg-red flex items-center justify-center">
-                  <span className="font-display italic font-black text-cream text-base leading-none" style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}>B</span>
-                </div>
-                <div className="font-mono text-[10px] uppercase tracking-[0.04em] text-ink font-semibold">
-                  INTERPOLATED, NOT CONCATENATED
-                </div>
+              <div className="lg:col-span-4 flex flex-col justify-end border-l-[1.5px] border-ink pl-6 py-2">
+                <p
+                  className="font-display italic font-normal text-soft-ink text-base lg:text-lg leading-[1.6] mb-6"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  <span className="font-bold not-italic text-ink">The TL;DR:</span> Insurance PDFs are messy. Standard AI fails because it only reads text, ignoring layout. Vision AI fails because it doesn&apos;t deeply understand words.
+                </p>
+                <p className="font-mono text-[11px] text-red uppercase font-bold tracking-widest">
+                  The Solution ↓
+                </p>
               </div>
-              <p
-                className="font-display italic font-normal text-ink text-[14px] leading-[1.45]"
-                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
-              >
-                Scores combined via a <span className="text-red font-bold">weighted sum</span>. <span className="text-red font-bold">Grid searched</span> α across 5 values, plus Top-K and threshold settings.
-              </p>
+            </div>
+          </section>
+
+          {/* FIG. 01 — THE MODALITY GAP */}
+          <section className="border-[1.5px] border-ink bg-cream p-8 md:p-12 relative shadow-[8px_8px_0_#1A1410]">
+            <div className="absolute top-0 right-0 bg-ink text-cream font-mono text-[10px] px-3 py-1 uppercase tracking-widest">
+              Fig. 01 · The Modality Gap
             </div>
 
-            {/* C — TUNED PER CONFIG */}
-            <div>
-              <div className="flex items-center gap-3 mb-3">
-                <div className="w-7 h-7 rounded-full bg-red flex items-center justify-center">
-                  <span className="font-display italic font-black text-cream text-base leading-none" style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}>C</span>
-                </div>
-                <div className="font-mono text-[10px] uppercase tracking-[0.04em] text-ink font-semibold">
-                  TUNED PER CONFIG
-                </div>
-              </div>
-              <p
-                className="font-display italic font-normal text-ink text-[14px] leading-[1.45]"
-                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
-              >
-                Best α depends on the <span className="text-red font-bold">document set and query type</span> — selected empirically from the grid search.
-              </p>
-            </div>
-
-            {/* D — DYNAMIC, NOT FIXED */}
-            <div>
-              <div className="flex items-center gap-3 mb-3">
-                <div className="w-7 h-7 rounded-full bg-red flex items-center justify-center">
-                  <span className="font-display italic font-black text-cream text-base leading-none" style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}>D</span>
-                </div>
-                <div className="font-mono text-[10px] uppercase tracking-[0.04em] text-ink font-semibold">
-                  DYNAMIC, NOT FIXED
-                </div>
-              </div>
-              <p
-                className="font-display italic font-normal text-ink text-[14px] leading-[1.45]"
-                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
-              >
-                Threshold cuts at the <span className="text-red font-bold">biggest ratio spike</span> between <span className="text-red font-bold">consecutive scores</span>.
-              </p>
-            </div>
-
-          </div>
-
-          {/* Closing transition row: text (left) + CTA button (right) */}
-          <div className="mt-12 lg:mt-16 flex justify-between items-center gap-6 flex-wrap">
-            <p
-              className="font-display italic font-normal text-ink text-base lg:text-[1.0625rem] leading-[1.5] max-w-[800px]"
+            <h3
+              className="font-display italic font-bold text-ink text-2xl lg:text-3xl mb-10 lg:mb-12 tracking-[-0.005em]"
               style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
             >
-              That&apos;s the architecture. But a retriever is only as good as the numbers that prove it. <span className="text-red font-bold italic">Turn the page</span> — Part II is where we ran the experiments and read the telemetry.
+              The Messy Reality of PDFs
+            </h3>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+              <ModalityCard
+                title="Text-Only Retrieval"
+                subtitle="Standard Embeddings"
+                icon="text"
+                problem="Misses Layout & Meaning"
+                description="Destroys spatial semantics like multi-column layouts, tables, and stamps."
+                accent="ink"
+              />
+              <ModalityCard
+                title="Vision-Only Retrieval"
+                subtitle="Image Embeddings"
+                icon="vision"
+                problem="Misses Semantic Depth"
+                description="Fails to understand the dense semantic meaning and domain-specific jargon."
+                accent="red"
+              />
+            </div>
+
+            <div className="mt-10 lg:mt-12 pt-6 lg:pt-8 border-t border-dashed border-ink/30 text-center">
+              <p
+                className="font-display italic text-lg lg:text-xl text-red"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                &ldquo;No single modality can fully understand these documents.&rdquo;
+              </p>
+            </div>
+          </section>
+
+          {/* THE DUAL-ENCODER SYSTEM */}
+          <section>
+            <div className="flex items-center gap-4 mb-10 lg:mb-12">
+              <div className="w-12 h-[1.5px] bg-ink" />
+              <h3
+                className="font-display italic font-bold text-ink text-2xl lg:text-3xl tracking-[-0.005em]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                The Dual-Encoder System
+              </h3>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
+              <div className="lg:col-span-4 space-y-6">
+                <p
+                  className="font-display italic font-normal text-ink text-base lg:text-lg leading-[1.55]"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  Instead of choosing one approach, we built a <span className="font-bold not-italic text-ink">parallel dual-encoder system</span>. Both encoders process the document simultaneously, and then <span className="font-bold not-italic text-red">their final similarity scores are fused together</span>.
+                </p>
+
+                {/* Interpolation Fusion box */}
+                <div className="bg-ink text-cream p-6 shadow-[6px_6px_0_#C8102E]">
+                  <h4 className="font-mono text-xs uppercase tracking-widest text-red mb-4 font-bold">
+                    The Interpolation Fusion
+                  </h4>
+                  <div
+                    className="font-display italic text-xl mb-2 text-center"
+                    style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                  >
+                    Final Score =
+                  </div>
+                  <div className="font-mono text-sm text-center bg-cream/10 py-3">
+                    α · sim_vis + (1 − α) · sim_txt
+                  </div>
+                  <p className="text-xs mt-4 text-cream/70 text-center leading-relaxed font-mono">
+                    The interpolation weight (α) is tuned via grid search per document type.
+                  </p>
+                </div>
+              </div>
+
+              <div className="lg:col-span-8">
+                <DualEncoderAnimation />
+              </div>
+            </div>
+          </section>
+
+          {/* SIDE-BY-SIDE: SCORE-DROP GATE + COMPLEMENTARY FIT */}
+          <section className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+            
+            {/* Score-Drop Gate (light card) */}
+            <div className="border-[1.5px] border-ink p-8 md:p-10 relative bg-cream">
+              <div className="absolute -top-3 left-8 bg-beige px-2 font-mono text-[10px] uppercase tracking-widest font-bold text-red">
+                Optimization
+              </div>
+              <h3
+                className="font-display italic font-bold text-ink text-2xl mb-4 tracking-[-0.005em]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                The Score-Drop Gate
+              </h3>
+              <p
+                className="font-display italic text-ink text-sm leading-[1.55] mb-8"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                Instead of a fixed Top-K (which passes noise to the LLM), we detect the largest drop between ranked pages and dynamically cut the rest. <span className="text-red font-bold">Fewer pages, faster latency.</span>
+              </p>
+              <DynamicCutoffAnimation />
+            </div>
+
+            {/* Complementary Fit (dark card) */}
+            <div className="border-[1.5px] border-ink p-8 md:p-10 bg-ink text-cream shadow-[8px_8px_0_#C8102E] relative">
+              <div className="absolute -top-3 left-8 bg-ink px-2 font-mono text-[10px] uppercase tracking-widest font-bold text-red">
+                Key Insight
+              </div>
+              <h3
+                className="font-display italic font-bold text-cream text-2xl mb-4 tracking-[-0.005em]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                The Complementary Fit
+              </h3>
+              <p
+                className="font-display italic text-cream/80 text-sm leading-[1.55] mb-12"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                Even when both models had similar accuracy, they retrieved completely different pages. <span className="text-red font-bold">ColQwen caught layout, Titan caught semantics.</span>
+              </p>
+              <OverlapVennAnimation />
+            </div>
+          </section>
+
+          {/* THE BOTTOM LINE */}
+          <section className="border-t-[1.5px] border-b-[1.5px] border-ink py-12 lg:py-16">
+            <div className="text-center mb-10 lg:mb-12">
+              <h3
+                className="font-display italic font-bold text-ink text-3xl lg:text-4xl mb-4 tracking-[-0.01em]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                The Bottom Line
+              </h3>
+              <p className="font-mono text-xs uppercase tracking-widest text-red font-bold">
+                Real-world metrics · Production Build
+              </p>
+            </div>
+
+            <div className="overflow-x-auto">
+              <table className="w-full text-left">
+                <thead>
+                  <tr className="border-b-[1.5px] border-ink font-mono text-xs uppercase tracking-widest text-ink">
+                    <th className="py-4 px-4 font-bold">Model Architecture</th>
+                    <th className="py-4 px-4 text-right font-bold">Recall@20</th>
+                    <th className="py-4 px-4 text-right font-bold">Recall@30</th>
+                    <th className="py-4 px-4 text-right font-bold">Latency Impact</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr className="border-b border-ink/10 hover:bg-ink/5 transition-colors">
+                    <td
+                      className="py-5 px-4 font-display italic font-bold text-ink text-base lg:text-lg"
+                      style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                    >
+                      ColQwen (Vision-Language)
+                    </td>
+                    <td className="py-5 px-4 text-right font-mono text-base text-ink">~77%</td>
+                    <td className="py-5 px-4 text-right font-mono text-base text-ink">~81%</td>
+                    <td className="py-5 px-4 text-right text-ink/50">—</td>
+                  </tr>
+                  <tr className="border-b border-ink/10 hover:bg-ink/5 transition-colors">
+                    <td
+                      className="py-5 px-4 font-display italic font-bold text-ink text-base lg:text-lg"
+                      style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                    >
+                      Titan V2 (Text Embedding)
+                    </td>
+                    <td className="py-5 px-4 text-right font-mono text-base text-ink">~79%</td>
+                    <td className="py-5 px-4 text-right font-mono text-base text-ink">~82%</td>
+                    <td className="py-5 px-4 text-right text-ink/50 font-mono text-xs uppercase tracking-widest">Baseline</td>
+                  </tr>
+                  <tr className="bg-ink text-cream">
+                    <td
+                      className="py-5 px-4 font-display italic font-bold text-base lg:text-lg flex items-center gap-2"
+                      style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                    >
+                      <span className="w-2 h-2 bg-red rounded-full inline-block" />
+                      Hybrid Dual-Encoder
+                    </td>
+                    <td className="py-5 px-4 text-right font-mono text-base text-red font-bold">~82%</td>
+                    <td className="py-5 px-4 text-right font-mono text-base text-red font-bold">~88%</td>
+                    <td className="py-5 px-4 text-right font-mono text-sm font-bold text-emerald-400">~20% Faster</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div className="mt-8 flex flex-wrap gap-3 justify-center">
+              <span className="px-4 py-2 border-[1.5px] border-ink text-[11px] font-mono uppercase font-bold bg-cream tracking-widest">
+                ✓ Reduced Hallucinations
+              </span>
+              <span className="px-4 py-2 border-[1.5px] border-ink text-[11px] font-mono uppercase font-bold bg-cream tracking-widest">
+                ✓ Fewer Retrieved Pages
+              </span>
+              <span className="px-4 py-2 border-[1.5px] border-ink text-[11px] font-mono uppercase font-bold bg-cream tracking-widest">
+                ✓ Better LLM Grounding
+              </span>
+            </div>
+          </section>
+
+          {/* CLOSING TRANSITION (NYL → Tech Mahindra) */}
+          <section className="flex justify-between items-center gap-6 flex-wrap">
+            <p
+              className="font-display italic font-normal text-ink text-base lg:text-[1.0625rem] leading-[1.5] max-w-[900px]"
+              style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+            >
+              That&apos;s the NY Life case. Next up — <span className="text-red font-bold italic">Tech Mahindra · 2024</span> · the paper that proved I could actually do research.
             </p>
 
             <Link
-              href="#hustle-nyl-2"
+              href="#hustle-tm-1"
+              scroll={false}
+              className="inline-flex items-center justify-center px-6 h-[44px] bg-ink text-cream font-mono text-[11px] uppercase tracking-[0.05em] font-medium hover:opacity-90 transition-opacity"
+            >
+              <span className="text-red">→</span>&nbsp;&nbsp;FEATURE 02 · TECH MAHINDRA
+            </Link>
+          </section>
+
+        </div>
+
+        {/* ============================================================
+            HUSTLE FRAME — Tech Mahindra · Part I · The Insight
+            ============================================================ */}
+        
+        <div id="hustle-tm-1" className="scroll-mt-16"></div>
+
+        {/* TagBar */}
+        <div className="px-6 sm:px-10 lg:px-16 mt-16 lg:mt-24">
+          <TagBar
+            left={<><span className="text-ink">Feature </span><span className="text-red font-medium">02</span><span className="text-ink"> of 03</span></>}
+            center={<span className="text-red">Tech Mahindra · Part I · The Insight</span>}
+            right="MAKERS LAB · PUNE 2024"
+          />
+        </div>
+
+        {/* Main content */}
+        <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16 max-w-[1400px] mx-auto">
+
+          {/* HERO ROW: Headline left + Interactive A/B faces right */}
+          <div className="flex flex-col lg:flex-row items-start justify-between gap-12 lg:gap-16">
+
+            {/* Left: kicker + headline + lead */}
+            <div className="w-full lg:w-1/2">
+              <ScrollFadeIn>
+                <div className="flex items-center gap-4 mb-10 lg:mb-12">
+                  <div className="w-[30px] h-[1.5px] bg-red"></div>
+                  <span className="font-mono text-[10px] text-red font-extrabold uppercase tracking-widest">
+                    THE BREAKTHROUGH
+                  </span>
+                </div>
+
+                <h2
+                  className="font-display italic font-black text-ink text-5xl sm:text-6xl lg:text-[5.25rem] leading-[0.9] tracking-[-0.03em] mb-8"
+                  style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                >
+                  Which one is<br />
+                  <span className="text-red">real?</span>
+                </h2>
+
+                <p
+                  className="font-display italic font-normal text-ink text-base lg:text-[1.0625rem] leading-[1.55] max-w-[560px]"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  Two faces. One is a real person; one was generated by StyleGAN2. <span className="font-bold not-italic">I had to look up my own dataset to be sure.</span> That&apos;s the problem worth solving — and the one <span className="font-bold not-italic text-red">I trained a model to answer in under a second.</span>
+                </p>
+              </ScrollFadeIn>
+            </div>
+
+            {/* Right: Interactive A/B scanner faces */}
+            <div className="w-full lg:w-1/2 flex justify-center lg:justify-end gap-8 lg:gap-12 lg:pr-4">
+              <ScannerFace
+                src="/photos/tm-face-a.png"
+                alt="Face A — hover to reveal"
+                label="A"
+                isReal={false}
+                delay={0}
+              />
+              <div className="mt-8 lg:mt-12">
+                <ScannerFace
+                  src="/photos/tm-face-b.png"
+                  alt="Face B — hover to reveal"
+                  label="B"
+                  isReal={true}
+                  delay={0.2}
+                />
+              </div>
+            </div>
+
+          </div>
+
+          {/* THE REVEAL — small left-bordered text block */}
+          <div className="mt-20 lg:mt-32 max-w-2xl">
+            <ScrollFadeIn>
+              <div className="border-l-[3px] border-red pl-6 ml-2 lg:ml-16">
+                <p className="font-mono text-[10px] uppercase tracking-widest text-red font-extrabold mb-3">
+                  THE REVEAL
+                </p>
+                <h3
+                  className="font-display italic font-black text-ink text-2xl lg:text-3xl mb-4 tracking-[-0.005em]"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  Both look real. Only one <span className="text-red">IS real.</span>
+                </h3>
+                <p className="font-body text-ink text-[14px] leading-[1.6]">
+                  Direct image analysis can&apos;t catch sophisticated GANs. So we built a forensic detector that doesn&apos;t look AT the face — it measures how the face behaves inside the generator&apos;s own latent space.
+                </p>
+              </div>
+            </ScrollFadeIn>
+          </div>
+
+          {/* FIG. 01 · THE SIGNATURE */}
+          <div className="mt-24 lg:mt-32">
+            <ScrollFadeIn>
+              <div className="border-[1.5px] border-ink bg-cream/60 backdrop-blur-md relative">
+
+                {/* Header line */}
+                <div className="border-b-[1.5px] border-ink py-2 px-4 lg:px-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-2">
+                  <div className="font-mono text-[10px] uppercase tracking-widest font-extrabold text-ink">
+                    FIG. 01 · THE SIGNATURE
+                  </div>
+                  <div className="font-mono text-[10px] uppercase tracking-widest font-medium text-ink/60 hidden md:block">
+                    STYLEGAN2 INVERSION · REGENERATION PAIRS
+                  </div>
+                  <div className="font-mono text-[10px] uppercase tracking-widest font-medium text-red">
+                    THIS IS THE WHOLE TRICK
+                  </div>
+                </div>
+
+                {/* Body */}
+                <div className="flex flex-col xl:flex-row">
+
+                  {/* Left column: 01 / TRICK + body + pull quote */}
+                  <div className="w-full xl:w-[40%] p-6 md:p-10 xl:border-r-[1.5px] border-ink border-dashed flex flex-col justify-between">
+                    <div>
+                      <h3
+                        className="font-display italic font-black text-red text-[5.5rem] leading-[0.8] mb-2 tracking-[-0.03em]"
+                        style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                      >
+                        01
+                      </h3>
+                      <div className="font-mono text-[10px] uppercase tracking-widest font-extrabold text-red mb-6">
+                        THE TRICK
+                      </div>
+
+                      <h4
+                        className="font-display italic font-black text-ink text-3xl lg:text-4xl mb-6 leading-tight tracking-[-0.005em]"
+                        style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                      >
+                        The generator gives <span className="text-red">itself</span> away.
+                      </h4>
+
+                      <p
+                        className="font-display italic font-normal text-ink text-[15px] leading-[1.6] mb-8"
+                        style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                      >
+                        StyleGAN2 can do the reverse of what it&apos;s famous for: take any image, invert it back to a latent vector, then regenerate. <span className="font-bold not-italic">Fakes come back almost identical</span> — they live inside the generator&apos;s native world. Real photos <span className="font-bold not-italic text-red">don&apos;t come back the same.</span> They drift. They distort. And that drift is measurable.
+                      </p>
+                    </div>
+
+                    <div className="mt-8 bg-red/10 border-l-[3px] border-red p-5">
+                      <p
+                        className="font-display italic font-normal text-ink text-[14px] leading-[1.6]"
+                        style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                      >
+                        If a generator can reconstruct you cleanly, <span className="font-bold not-italic text-red">you&apos;re one of its own.</span> If it can&apos;t, you&apos;re real.
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Right column: two image pairs */}
+                  <div className="w-full xl:w-[60%] p-6 md:p-10">
+
+                    <div className="flex flex-col md:flex-row gap-8 lg:gap-12 w-full justify-between items-start relative">
+
+                      {/* Pair 1: AI-Generated */}
+                      <div className="flex flex-col w-full md:w-[45%]">
+                        <div className="flex items-center gap-4 mb-6">
+                          <div className="w-6 h-[1.5px] bg-red"></div>
+                          <span className="font-mono text-[10px] text-red font-medium uppercase tracking-widest">
+                            AI-GENERATED · A PAIR
+                          </span>
+                        </div>
+
+                        <div className="flex gap-4">
+                          <div className="relative group overflow-hidden w-1/2 aspect-[3/4] border border-ink/20">
+                            <Image
+                              src="/photos/tm-ai-input.png"
+                              alt="AI-generated face — input"
+                              fill
+                              className="object-cover group-hover:scale-105 transition-transform duration-700"
+                              sizes="(max-width: 768px) 50vw, 200px"
+                            />
+                            <div className="absolute bottom-2 left-0 w-full text-center">
+                              <span className="font-mono text-[9px] text-cream font-extrabold uppercase tracking-widest" style={{ filter: 'drop-shadow(0 1px 2px rgba(0,0,0,0.6))' }}>
+                                INPUT (AI)
+                              </span>
+                            </div>
+                          </div>
+                          <div className="relative group overflow-hidden w-1/2 aspect-[3/4] border border-ink/20">
+                            <Image
+                              src="/photos/tm-ai-regen.png"
+                              alt="AI-generated face — regenerated"
+                              fill
+                              className="object-cover group-hover:scale-105 transition-transform duration-700"
+                              sizes="(max-width: 768px) 50vw, 200px"
+                            />
+                            <div className="absolute bottom-2 left-0 w-full text-center">
+                              <span className="font-mono text-[9px] text-cream font-extrabold uppercase tracking-widest" style={{ filter: 'drop-shadow(0 1px 2px rgba(0,0,0,0.6))' }}>
+                                REGEN (AI)
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div className="mt-6 pt-6 border-t border-ink/20 border-dashed">
+                          <p className="font-body text-ink text-sm leading-[1.6]">
+                            <span className="font-bold">Nearly identical.</span> Low Euclidean distance, high cosine similarity — <span className="italic text-red">the tell for a fake.</span>
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* Center divider */}
+                      <div className="hidden md:block absolute left-1/2 top-0 bottom-0 border-l border-ink/20 border-dashed -translate-x-1/2"></div>
+
+                      {/* Pair 2: Real Photo */}
+                      <div className="flex flex-col w-full md:w-[45%]">
+                        <div className="flex items-center gap-4 mb-6">
+                          <div className="w-6 h-[1.5px] bg-ink"></div>
+                          <span className="font-mono text-[10px] text-ink/60 font-medium uppercase tracking-widest">
+                            REAL PHOTO · A PAIR
+                          </span>
+                        </div>
+
+                        <div className="flex gap-4">
+                          <div className="relative group overflow-hidden w-1/2 aspect-[3/4] border border-ink/20">
+                            <Image
+                              src="/photos/tm-real-input.png"
+                              alt="Real face — input"
+                              fill
+                              className="object-cover group-hover:scale-105 transition-transform duration-700"
+                              sizes="(max-width: 768px) 50vw, 200px"
+                            />
+                            <div className="absolute bottom-2 left-0 w-full text-center">
+                              <span className="font-mono text-[9px] text-cream font-extrabold uppercase tracking-widest" style={{ filter: 'drop-shadow(0 1px 2px rgba(0,0,0,0.6))' }}>
+                                INPUT (REAL)
+                              </span>
+                            </div>
+                          </div>
+                          <div className="relative group overflow-hidden w-1/2 aspect-[3/4] border border-ink/20">
+                            <Image
+                              src="/photos/tm-real-regen.png"
+                              alt="Real face — regenerated (distorted)"
+                              fill
+                              className="object-cover group-hover:scale-105 transition-transform duration-700"
+                              sizes="(max-width: 768px) 50vw, 200px"
+                            />
+                            <div className="absolute bottom-2 left-0 w-full text-center">
+                              <span className="font-mono text-[9px] text-cream font-extrabold uppercase tracking-widest" style={{ filter: 'drop-shadow(0 1px 2px rgba(0,0,0,0.6))' }}>
+                                REGEN (REAL)
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div className="mt-6 pt-6 border-t border-ink/20 border-dashed">
+                          <p className="font-body text-ink text-sm leading-[1.6]">
+                            <span className="font-bold">Visibly different.</span> The generator distorts what it wasn&apos;t trained to produce — and that&apos;s the signature.
+                          </p>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </ScrollFadeIn>
+          </div>
+
+          {/* CLOSING TRANSITION (Tech Mahindra → next chapter) */}
+          <div className="mt-12 lg:mt-16 flex justify-between items-center gap-6 flex-wrap">
+            <p
+              className="font-display italic font-normal text-ink text-base lg:text-[1.0625rem] leading-[1.5] max-w-[900px]"
+              style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+            >
+              That&apos;s the idea. <span className="text-red font-bold italic">Now the proof</span> — the pipeline that ran it, and the numbers that came out the other side.
+            </p>
+
+            <Link
+              href="#hustle-tm-2"
               scroll={false}
               className="inline-flex items-center justify-center px-6 h-[44px] bg-ink text-cream font-mono text-[11px] uppercase tracking-[0.05em] font-medium hover:opacity-90 transition-opacity"
             >
@@ -1131,6 +1471,377 @@ export default function Home() {
           </div>
 
         </div>
+
+        {/* ============================================================
+            HUSTLE FRAME — Tech Mahindra · Part II · The Proof
+            ============================================================ */}
+        
+        <div id="hustle-tm-2" className="scroll-mt-16"></div>
+
+        {/* TagBar */}
+        <div className="px-6 sm:px-10 lg:px-16 mt-16 lg:mt-24">
+          <TagBar
+            left={<><span className="text-ink">Feature </span><span className="text-red font-medium">02</span><span className="text-ink"> of 03</span></>}
+            center={<span className="text-red">Tech Mahindra · Part II · The Proof</span>}
+            right="MAKERS LAB · PUNE 2024"
+          />
+        </div>
+
+        {/* Main content */}
+        <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16 max-w-[1400px] mx-auto">
+
+          {/* HERO */}
+          <div className="mb-20 lg:mb-32 border-b-[1.5px] border-ink pb-12 lg:pb-16">
+            <ScrollFadeIn>
+              <div className="flex items-center gap-4 mb-10 lg:mb-12">
+                <div className="w-[30px] h-[1.5px] bg-red"></div>
+                <span className="font-mono text-[10px] text-red font-medium uppercase tracking-widest">
+                  THE PIPELINE · WHAT WORKED · WHAT DID NOT
+                </span>
+              </div>
+
+              <h2
+                className="font-display italic font-black text-ink text-5xl sm:text-7xl lg:text-[7vw] leading-[0.9] tracking-[-0.04em] uppercase"
+                style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+              >
+                What the<br />
+                <span className="text-red relative inline-block">
+                  generator
+                </span><br />
+                couldn&apos;t hide.
+              </h2>
+
+              <div className="flex justify-end">
+                <p
+                  className="font-display italic font-normal text-ink text-base lg:text-lg leading-[1.5] tracking-[-0.003em] max-w-[500px] mt-12 lg:mt-16"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  <span className="font-bold not-italic">Part I was the idea.</span> This is the pipeline that ran it — <span className="font-bold not-italic text-red">10,000 paired images</span>, a short list of features that mattered, and a result that worked cleanly on the problem we defined.
+                </p>
+              </div>
+            </ScrollFadeIn>
+          </div>
+
+          {/* FIG. 02 — THE PIPELINE (interactive demo) */}
+          <div className="mb-24 lg:mb-32">
+            <ScrollFadeIn>
+              <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-6 gap-3">
+                <div className="font-mono text-[12px] uppercase tracking-widest font-bold text-ink">
+                  FIG. 02 · THE PIPELINE
+                </div>
+                <div className="font-mono text-[10px] uppercase tracking-widest text-red">
+                  10,000 IMAGE PAIRS · LIVE DEMO
+                </div>
+              </div>
+
+              <PipelineDemo />
+            </ScrollFadeIn>
+          </div>
+
+          {/* FIG. 03 — TWO METRICS THAT MATTERED (editorial pull-quote) */}
+          <div className="mb-24 lg:mb-32 flex justify-center">
+            <ScrollFadeIn>
+              <div className="max-w-[700px] w-full border-t border-b border-red py-12 relative">
+                <h3
+                  className="font-display italic font-black text-ink text-2xl lg:text-3xl leading-[1.3] text-center mb-10 tracking-[-0.005em]"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  We measured seven things about the reconstruction. <span className="text-red">Two of them mattered.</span> The other five were noise.
+                </h3>
+
+                <div className="flex flex-col items-center gap-3 font-mono text-[10px] uppercase tracking-[0.2em] text-ink">
+                  <div className="flex items-center justify-center gap-4 w-full">
+                    <span className="text-red font-bold text-right w-24">PRIMARY ·</span>
+                    <span className="font-medium text-left w-48">Euclidean Distance</span>
+                  </div>
+                  <div className="flex items-center justify-center gap-4 w-full">
+                    <span className="text-red font-bold text-right w-24">SUPPORT ·</span>
+                    <span className="font-medium text-left w-48">CLIP Cosine Sim.</span>
+                  </div>
+                  <div className="mt-6 pt-6 text-ink/40 text-[9px] tracking-[0.3em] font-medium text-center">
+                    OTHER · MSE · PERCEPTUAL · SSIM · PSNR · SIFT
+                  </div>
+                </div>
+              </div>
+            </ScrollFadeIn>
+          </div>
+
+          {/* FIG. 04 — THE FINAL LINE (3 cols: result · limits · credit) */}
+          <div className="mb-20 lg:mb-32">
+            <ScrollFadeIn>
+              <div className="bg-ink text-cream border-[1.5px] border-ink shadow-[12px_12px_0_#C8102E] relative">
+                
+                {/* Top header */}
+                <div className="flex flex-col md:flex-row justify-between items-start md:items-center px-8 md:px-12 py-5 border-b-[1.5px] border-cream/20 font-mono text-[9px] tracking-widest uppercase gap-4">
+                  <div className="flex gap-6">
+                    <span className="text-cream font-bold">FIG. 04 · THE FINAL LINE</span>
+                    <span className="text-cream/50 hidden sm:block">RESULT · LIMITS · CREDIT</span>
+                  </div>
+                  <div className="text-red font-bold">WHITEPAPER · MAKERS LAB, 2024</div>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-12">
+
+                  {/* Col 1 — RESULT */}
+                  <div className="md:col-span-5 flex flex-col justify-between p-8 md:p-12 border-b-[1.5px] md:border-b-0 md:border-r-[1.5px] border-cream/20">
+                    <div>
+                      <div className="font-mono text-red text-[10px] tracking-widest uppercase font-bold mb-6">
+                        WHAT WE MEASURED
+                      </div>
+                      <div className="mb-8">
+                        <FlickerNumber />
+                        <div className="font-mono text-[12px] text-cream/50 tracking-widest mt-2 uppercase font-bold">
+                          ± 0.10% Variance
+                        </div>
+                      </div>
+                    </div>
+                    <p className="font-body text-[16px] leading-[1.6] text-cream/80 font-light">
+                      <strong className="text-cream font-medium">10-fold cross-validation</strong> on the 10,000-image paired set. The signal was consistent, not a fluke of one split.
+                    </p>
+                  </div>
+
+                  {/* Col 2 — LIMITS */}
+                  <div className="md:col-span-4 flex flex-col justify-between p-8 md:p-12 border-b-[1.5px] md:border-b-0 md:border-r-[1.5px] border-cream/20">
+                    <div>
+                      <div className="font-mono text-red text-[10px] tracking-widest uppercase font-bold mb-6">
+                        WHAT WE DIDN&apos;T
+                      </div>
+                      <h3
+                        className="font-display text-3xl lg:text-4xl font-black italic leading-[1] text-cream mb-2 tracking-tight uppercase"
+                        style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                      >
+                        One generator.<br />
+                        <span className="text-red">One distribution.</span>
+                      </h3>
+                    </div>
+                    <p className="font-body text-[16px] leading-[1.6] mt-8 text-cream/80 font-light">
+                      The system learned to spot <strong className="text-cream font-medium">StyleGAN2</strong>. <span className="text-red font-medium">Future work:</span> parallel pipelines for BigGAN, CycleGAN, SAGAN.
+                    </p>
+                  </div>
+
+                  {/* Col 3 — CREDIT */}
+                  <div className="md:col-span-3 flex flex-col justify-between p-8 md:p-12">
+                    <div>
+                      <div className="font-mono text-red text-[10px] tracking-widest uppercase font-bold mb-6">
+                        CREDIT WHERE IT&apos;S DUE
+                      </div>
+                      <div className="flex flex-col gap-3 mb-6">
+                        <a
+                          href="#"
+                          className="inline-flex items-center justify-center bg-red text-cream font-mono text-[10px] tracking-widest uppercase px-4 py-3 hover:bg-cream hover:text-red transition-colors font-bold text-center"
+                        >
+                          WHITEPAPER PDF
+                        </a>
+                        <div className="inline-flex items-center justify-center border-[1.5px] border-cream/20 text-cream font-mono text-[10px] tracking-widest uppercase px-4 py-3 font-bold text-center">
+                          BRAVO AWARD
+                        </div>
+                      </div>
+                    </div>
+                    <p className="font-body text-[14px] leading-[1.6] mt-8 text-cream/60 font-light">
+                      Guidance: <strong className="text-cream font-medium">Nikhil Malhotra</strong> &amp; <strong className="text-cream font-medium">Amit Dubey</strong>. Makers Lab, Tech Mahindra.
+                    </p>
+                    <p className="font-mono text-[9px] uppercase tracking-widest text-cream/40 mt-3">
+                      Co-authored with Rashi Solanki.
+                    </p>
+                  </div>
+
+                </div>
+              </div>
+            </ScrollFadeIn>
+          </div>
+
+          {/* CLOSING TRANSITION (Tech Mahindra Pt II → Tredence) */}
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-center border-t-[1.5px] border-ink pt-10 gap-8">
+            <p
+              className="font-display italic font-normal text-ink text-base lg:text-[1.0625rem] leading-[1.5] max-w-[900px]"
+              style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+            >
+              <span className="font-bold">That&apos;s the Tech Mahindra case.</span> One more step back — <span className="text-red font-bold italic">Tredence · 2022</span> · the first dataset, the first team, the first time any of this felt real.
+            </p>
+
+            <Link
+              href="#hustle-tredence"
+              scroll={false}
+              className="inline-flex items-center justify-center px-6 h-[44px] bg-ink text-cream font-mono text-[11px] uppercase tracking-[0.05em] font-medium hover:opacity-90 transition-opacity"
+            >
+              <span className="text-red">→</span>&nbsp;&nbsp;FEATURE 03 · TREDENCE
+            </Link>
+          </div>
+
+        </div>
+        {/* ============================================================
+            HUSTLE FRAME — Tredence · The First Shot
+            ============================================================ */}
+        
+        <div id="hustle-tredence" className="scroll-mt-16"></div>
+
+        {/* TagBar */}
+        <div className="px-6 sm:px-10 lg:px-16 mt-16 lg:mt-24">
+          <TagBar
+            left={<><span className="text-ink">Feature </span><span className="text-red font-medium">03</span><span className="text-ink"> of 03</span></>}
+            center={<span className="text-red">Tredence · The First Shot</span>}
+            right="REMOTE · 2022 – 2023"
+          />
+        </div>
+
+        {/* Main content */}
+        <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16 max-w-[1400px] mx-auto">
+
+          {/* HERO */}
+          <div className="mb-20 lg:mb-32">
+            <ScrollFadeIn>
+              <div className="flex items-center gap-4 mb-10 lg:mb-12">
+                <div className="w-[30px] h-[1.5px] bg-red"></div>
+                <span className="font-mono text-[10px] text-red font-medium uppercase tracking-widest">
+                  CLINICAL NLP · THE FIRST REAL DATASET
+                </span>
+              </div>
+
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+                
+                <div className="lg:col-span-7">
+                  <h2
+                    className="font-display italic font-black text-ink text-5xl sm:text-7xl lg:text-[6.5rem] leading-[0.95] tracking-[-0.03em]"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    Clinical text,<br />
+                    <span className="text-red">classified.</span>
+                  </h2>
+                </div>
+
+                <div className="lg:col-span-5 flex items-end">
+                  <p
+                    className="font-display italic font-normal text-ink text-base lg:text-lg leading-[1.55] tracking-[-0.003em]"
+                    style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                  >
+                    <span className="font-bold not-italic">My first internship.</span> Medical transcripts in, medical specialties out. Classical NLP — <span className="font-bold not-italic text-red">tokenize, tag, lemmatize, vectorize</span> — and a feature selection routine that earned its keep.
+                  </p>
+                </div>
+
+              </div>
+            </ScrollFadeIn>
+          </div>
+
+          {/* FIG. 01 — THE PIPELINE (interactive 4-stage demo) */}
+          <div className="mb-24 lg:mb-32">
+            <ScrollFadeIn>
+              <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-4 gap-3">
+                <div className="font-mono text-[10px] uppercase tracking-widest font-bold text-ink">
+                  FIG. 01 · THE PIPELINE — CLEAN → PREPROCESS → SELECT → CLASSIFY
+                </div>
+                <div className="font-mono text-[10px] uppercase tracking-widest text-red font-bold">
+                  2,377 TRANSCRIPTS · 40 SPECIALTIES
+                </div>
+              </div>
+
+              <TredencePipelineDemo />
+
+              <div className="flex justify-between items-center mt-4 text-[11px] font-mono uppercase">
+                <div className="text-soft-ink tracking-widest">
+                  Dataset · MEDICAL TRANSCRIPTIONS (KAGGLE, sourced from MTSAMPLES.COM)
+                </div>
+                <div
+                  className="font-display italic text-ink text-[14px]"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  The method was classical. The limit wasn&apos;t the model.
+                </div>
+              </div>
+            </ScrollFadeIn>
+          </div>
+
+          {/* FIG. 04 — THE FINAL LINE (3 cols: result · finding · takeaway) */}
+          <div className="mb-20 lg:mb-32">
+            <ScrollFadeIn>
+              <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-4 gap-3">
+                <div className="font-mono text-[10px] uppercase tracking-widest font-bold text-ink">
+                  FIG. 02 · THE FINAL LINE — RESULT · FINDING · TAKEAWAY
+                </div>
+                <div className="font-mono text-[10px] uppercase tracking-widest text-red font-bold">
+                  TREDENCE · 2022 – 2023
+                </div>
+              </div>
+
+              <div className="bg-ink text-cream p-8 md:p-10 shadow-[8px_8px_0_#C8102E] border-[1.5px] border-ink">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6">
+
+                  {/* Col 1 — RESULT */}
+                  <div className="flex flex-col border-b md:border-b-0 md:border-r-[1.5px] border-dashed border-cream/30 pb-6 md:pb-0 md:pr-6">
+                    <div className="flex justify-between font-mono text-[10px] text-cream/50 mb-6 uppercase tracking-widest">
+                      <span>WHAT WE MEASURED</span>
+                      <span>03A</span>
+                    </div>
+                    <div
+                      className="text-[32px] md:text-[40px] font-display font-black italic leading-[1] mb-4"
+                      style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                    >
+                      <span className="block text-cream">99% on 2 classes.</span>
+                      <span className="block text-red">75% on 3.</span>
+                    </div>
+                    <p className="font-display italic text-[16px] leading-[1.5] text-cream/90 mt-auto" style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}>
+                      Five classifiers tested across binary and multiclass settings. <span className="font-bold not-italic">All landed in a similar range</span> — and the ceiling dropped fast as classes were added.
+                    </p>
+                  </div>
+
+                  {/* Col 2 — FINDING */}
+                  <div className="flex flex-col border-b md:border-b-0 md:border-r-[1.5px] border-dashed border-cream/30 pb-6 md:pb-0 md:px-6">
+                    <div className="flex justify-between font-mono text-[10px] text-cream/50 mb-6 uppercase tracking-widest">
+                      <span>WHAT WE FOUND</span>
+                      <span>03B</span>
+                    </div>
+                    <h3
+                      className="text-[24px] md:text-[28px] font-display font-bold italic leading-[1.1] mb-4"
+                      style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                    >
+                      The overlap lived in the <span className="text-red">data.</span>
+                    </h3>
+                    <p className="font-body text-[14px] leading-[1.6] text-cream/80 font-light mt-auto">
+                      Cosine and Jaccard similarity showed many transcripts were near-identical across specialties. Doctors write about surgery and history <span className="font-medium text-cream">regardless of department.</span>
+                    </p>
+                  </div>
+
+                  {/* Col 3 — TAKEAWAY */}
+                  <div className="flex flex-col md:pl-6">
+                    <div className="flex justify-between font-mono text-[10px] text-cream/50 mb-6 uppercase tracking-widest">
+                      <span>WHAT IT TAUGHT ME</span>
+                      <span>03C</span>
+                    </div>
+                    <h3
+                      className="text-[28px] md:text-[32px] font-display font-black italic leading-[1.1] mb-4 text-cream"
+                      style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                    >
+                      <span className="text-red">Data quality</span> beats model choice.
+                    </h3>
+                    <p className="font-body text-[14px] leading-[1.6] text-cream/80 font-light mt-auto">
+                      Five different classifiers, one stubborn ceiling. <span className="text-red font-medium">The limit wasn&apos;t the model</span> — it was how cleanly the labels separated in the text.
+                    </p>
+                  </div>
+
+                </div>
+              </div>
+            </ScrollFadeIn>
+          </div>
+
+          {/* CLOSING TRANSITION (Tredence → Research Shelf) */}
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-center border-t-[1.5px] border-ink pt-10 gap-8">
+            <p
+              className="font-display italic font-normal text-ink text-2xl lg:text-[1.75rem] leading-[1.4] max-w-[600px]"
+              style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+            >
+              Three internships. <span className="text-red font-bold">One arc.</span>
+            </p>
+
+            <Link
+              href="#research-shelf"
+              scroll={false}
+              className="inline-flex items-center justify-center px-6 h-[44px] bg-ink text-cream font-mono text-[11px] uppercase tracking-[0.05em] font-medium hover:opacity-90 transition-opacity"
+            >
+              <span className="text-red">→</span>&nbsp;&nbsp;THE RESEARCH SHELF
+            </Link>
+          </div>
+
+        </div>
+
       </section>
 
       {/* ============================================================
