@@ -1841,26 +1841,924 @@ export default function Home() {
           </div>
 
         </div>
+        {/* ============================================================
+            HUSTLE FRAME — The Research Shelf · Chapter 02 Closing
+            ============================================================ */}
+        
+        <div id="research-shelf" className="scroll-mt-16"></div>
+
+        {/* TagBar */}
+        <div className="px-6 sm:px-10 lg:px-16 mt-16 lg:mt-24">
+          <TagBar
+            left={<><span className="text-ink">Chapter </span><span className="text-red font-medium">02</span><span className="text-ink"> · Closing</span></>}
+            center={<span className="text-red">The Research Shelf</span>}
+            right="5 PAPERS · 2022 – 2024"
+          />
+        </div>
+
+        {/* Main content */}
+        <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16 max-w-[1400px] mx-auto">
+
+          {/* HERO */}
+          <div className="mb-12 lg:mb-16">
+            <ScrollFadeIn>
+              <div className="flex items-center gap-4 mb-8 lg:mb-10">
+                <div className="w-[30px] h-[1.5px] bg-red"></div>
+                <span className="font-mono text-[10px] text-red font-medium uppercase tracking-widest">
+                  THE BODY OF WORK, BRIEFLY
+                </span>
+              </div>
+
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
+
+                <div className="lg:col-span-7">
+                  <h2
+                    className="font-display italic font-black text-ink text-6xl sm:text-7xl lg:text-[7.5rem] leading-[0.95] tracking-[-0.03em]"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    The <span className="text-red">shelf.</span>
+                  </h2>
+                </div>
+
+                <div className="lg:col-span-5">
+                  <p
+                    className="font-display italic font-normal text-ink text-base lg:text-[1.0625rem] leading-[1.55] tracking-[-0.003em]"
+                    style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                  >
+                    Five papers between Vellore and the lab. <span className="font-bold not-italic">Three published, two whitepapers.</span> Different problems — clinical text, real faces, fake faces, tired faces, university operations — <span className="font-bold not-italic text-red">one collaborator across all of them.</span>
+                  </p>
+                </div>
+
+              </div>
+            </ScrollFadeIn>
+          </div>
+
+          {/* TOP STAT STRIP — 4 cells (dark) */}
+          <div className="mb-12 lg:mb-16">
+            <ScrollFadeIn>
+              <div className="bg-ink text-cream grid grid-cols-2 md:grid-cols-4 divide-x divide-cream/20">
+                
+                <div className="p-6 md:p-8 flex items-baseline gap-4">
+                  <div
+                    className="font-display italic font-black text-red text-5xl lg:text-6xl leading-none"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    5
+                  </div>
+                  <div className="font-mono text-[10px] uppercase tracking-widest leading-tight">
+                    PAPERS<br />
+                    <span className="text-cream/60">2022 – 2024</span>
+                  </div>
+                </div>
+
+                <div className="p-6 md:p-8 flex items-baseline gap-4">
+                  <div
+                    className="font-display italic font-black text-red text-5xl lg:text-6xl leading-none"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    3
+                  </div>
+                  <div className="font-mono text-[10px] uppercase tracking-widest leading-tight">
+                    PUBLISHED<br />
+                    <span className="text-cream/60">IEEE · IJRITCC</span>
+                  </div>
+                </div>
+
+                <div className="p-6 md:p-8 flex items-baseline gap-4">
+                  <div
+                    className="font-display italic font-black text-red text-5xl lg:text-6xl leading-none"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    2
+                  </div>
+                  <div className="font-mono text-[10px] uppercase tracking-widest leading-tight">
+                    WHITEPAPER<br />
+                    <span className="text-cream/60">VIT · TECH M.</span>
+                  </div>
+                </div>
+
+                <div className="p-6 md:p-8 flex items-baseline gap-4">
+                  <div
+                    className="font-display italic font-black text-red text-5xl lg:text-6xl leading-none"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    1
+                  </div>
+                  <div className="font-mono text-[10px] uppercase tracking-widest leading-tight">
+                    RECURRING<br />
+                    <span className="text-cream/60">CO-AUTHOR</span>
+                  </div>
+                </div>
+
+              </div>
+            </ScrollFadeIn>
+          </div>
+
+          {/* FIG. 01 — THE CATALOG (5 paper rows) */}
+          <div className="mb-12 lg:mb-16">
+            <ScrollFadeIn>
+              <div className="border-[1.5px] border-ink bg-cream/40">
+
+                {/* Header line */}
+                <div className="border-b-[1.5px] border-ink py-2.5 px-6 lg:px-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-2 font-mono text-[10px] uppercase tracking-widest">
+                  <div className="font-bold text-ink">FIG. 01 · THE CATALOG</div>
+                  <div className="text-ink/60 hidden md:block">REVERSE CHRONOLOGICAL · NEWEST FIRST</div>
+                  <div className="text-red font-medium">COLLABORATIVE WORK</div>
+                </div>
+
+                {/* Paper rows */}
+                <div className="divide-y divide-ink/15">
+
+                  {/* No. 01 — RAG Chatbot · 2024 · WHITEPAPER */}
+                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 p-6 lg:p-8 hover:bg-cream/70 transition-colors group">
+                    <div className="lg:col-span-1 flex lg:flex-col gap-3 lg:gap-1 items-baseline">
+                      <span
+                        className="font-display italic font-black text-red text-3xl lg:text-4xl leading-none"
+                        style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                      >
+                        2024
+                      </span>
+                    </div>
+                    <div className="lg:col-span-9">
+                      <div className="font-mono text-[9px] uppercase tracking-widest text-ink/50 mb-2">No. 01</div>
+                      <h3
+                        className="font-display italic font-bold text-ink text-lg lg:text-[1.375rem] leading-[1.3] mb-2 tracking-[-0.005em]"
+                        style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                      >
+                        A Retrieval-Augmented Generation (RAG) Chatbot personalized for VIT Vellore Operations
+                      </h3>
+                      <div className="font-mono text-[10px] uppercase tracking-widest text-ink/70">
+                        VEER SANGHAVI · RASHI SOLANKI · VIT · <span className="text-red">FAISS</span> · <span className="text-red">LangChain</span> · <span className="text-red">GPT-3.5</span>
+                      </div>
+                    </div>
+                    <div className="lg:col-span-2 flex flex-col items-start lg:items-end gap-2">
+                      
+                      <a  href="#"
+                        className="inline-flex items-center justify-center bg-red text-cream font-mono text-[10px] tracking-widest uppercase px-4 py-2 hover:bg-ink transition-colors font-bold"
+                      >
+                        WHITEPAPER
+                      </a>
+                      <div className="font-mono text-[9px] uppercase tracking-widest text-ink/50 text-left lg:text-right leading-tight">
+                        VIT<br />INTERNAL
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* No. 02 — StyleGAN2 Detection · 2024 · WHITEPAPER */}
+                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 p-6 lg:p-8 hover:bg-cream/70 transition-colors group">
+                    <div className="lg:col-span-1 flex lg:flex-col gap-3 lg:gap-1 items-baseline">
+                      <span
+                        className="font-display italic font-black text-red text-3xl lg:text-4xl leading-none"
+                        style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                      >
+                        2024
+                      </span>
+                    </div>
+                    <div className="lg:col-span-9">
+                      <div className="font-mono text-[9px] uppercase tracking-widest text-ink/50 mb-2">No. 02</div>
+                      <h3
+                        className="font-display italic font-bold text-ink text-lg lg:text-[1.375rem] leading-[1.3] mb-2 tracking-[-0.005em]"
+                        style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                      >
+                        Detecting Synthetic Human Faces Generated by StyleGAN2
+                      </h3>
+                      <div className="font-mono text-[10px] uppercase tracking-widest text-ink/70">
+                        VEER SANGHAVI · RASHI SOLANKI · TECH MAHINDRA · <span className="text-red">STYLEGAN2 INVERSION</span> · <span className="text-red">XGBOOST</span>
+                      </div>
+                    </div>
+                    <div className="lg:col-span-2 flex flex-col items-start lg:items-end gap-2">
+                      
+                      <a  href="#"
+                        className="inline-flex items-center justify-center bg-red text-cream font-mono text-[10px] tracking-widest uppercase px-4 py-2 hover:bg-ink transition-colors font-bold"
+                      >
+                        WHITEPAPER
+                      </a>
+                      <div className="font-mono text-[9px] uppercase tracking-widest text-ink/50 text-left lg:text-right leading-tight">
+                        MAKERS LAB<br />TECH MAHINDRA
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* No. 03 — Drowsiness Detection · 2024 · PUBLISHED */}
+                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 p-6 lg:p-8 hover:bg-cream/70 transition-colors group">
+                    <div className="lg:col-span-1 flex lg:flex-col gap-3 lg:gap-1 items-baseline">
+                      <span
+                        className="font-display italic font-black text-red text-3xl lg:text-4xl leading-none"
+                        style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                      >
+                        2024
+                      </span>
+                    </div>
+                    <div className="lg:col-span-9">
+                      <div className="font-mono text-[9px] uppercase tracking-widest text-ink/50 mb-2">No. 03</div>
+                      <h3
+                        className="font-display italic font-bold text-ink text-lg lg:text-[1.375rem] leading-[1.3] mb-2 tracking-[-0.005em]"
+                        style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                      >
+                        Enhancing Driver Safety: Real-Time Drowsiness Detection through Eye Aspect Ratio and CNN-Based Eye State Analysis
+                      </h3>
+                      <div className="font-mono text-[10px] uppercase tracking-widest text-ink/70">
+                        VIT UNDERGRADUATE RESEARCH · <span className="text-red">OPENCV</span> · <span className="text-red">KERAS</span> · <span className="text-red">CNN</span>
+                      </div>
+                    </div>
+                    <div className="lg:col-span-2 flex flex-col items-start lg:items-end gap-2">
+                      
+                      <a  href="#"
+                        className="inline-flex items-center justify-center bg-red text-cream font-mono text-[10px] tracking-widest uppercase px-4 py-2 hover:bg-ink transition-colors font-bold"
+                      >
+                        PUBLISHED
+                      </a>
+                      <div className="font-mono text-[9px] uppercase tracking-widest text-ink/50 text-left lg:text-right leading-tight">
+                        IEEE<br />CONFERENCE
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* No. 04 — Clinical Text Classification · 2023 · PUBLISHED */}
+                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 p-6 lg:p-8 hover:bg-cream/70 transition-colors group">
+                    <div className="lg:col-span-1 flex lg:flex-col gap-3 lg:gap-1 items-baseline">
+                      <span
+                        className="font-display italic font-black text-red text-3xl lg:text-4xl leading-none"
+                        style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                      >
+                        2023
+                      </span>
+                    </div>
+                    <div className="lg:col-span-9">
+                      <div className="font-mono text-[9px] uppercase tracking-widest text-ink/50 mb-2">No. 04</div>
+                      <h3
+                        className="font-display italic font-bold text-ink text-lg lg:text-[1.375rem] leading-[1.3] mb-2 tracking-[-0.005em]"
+                        style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                      >
+                        Clinical Text Classification Using Sequential Forward Selection
+                      </h3>
+                      <div className="font-mono text-[10px] uppercase tracking-widest text-ink/70">
+                        DR. RAJKUMAR R. · VEER SANGHAVI · DR. JOLLY MASIH · RASHI SOLANKI · <span className="text-red">NLTK</span> · <span className="text-red">TF-IDF</span> · <span className="text-red">CATBOOST</span>
+                      </div>
+                    </div>
+                    <div className="lg:col-span-2 flex flex-col items-start lg:items-end gap-2">
+                      
+                      <a  href="#"
+                        className="inline-flex items-center justify-center bg-red text-cream font-mono text-[10px] tracking-widest uppercase px-4 py-2 hover:bg-ink transition-colors font-bold"
+                      >
+                        PUBLISHED
+                      </a>
+                      <div className="font-mono text-[9px] uppercase tracking-widest text-ink/50 text-left lg:text-right leading-tight">
+                        ICIITCEE<br />IEEE
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* No. 05 — Facial Recognition Clusters · 2023 · PUBLISHED */}
+                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 p-6 lg:p-8 hover:bg-cream/70 transition-colors group">
+                    <div className="lg:col-span-1 flex lg:flex-col gap-3 lg:gap-1 items-baseline">
+                      <span
+                        className="font-display italic font-black text-red text-3xl lg:text-4xl leading-none"
+                        style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                      >
+                        2023
+                      </span>
+                    </div>
+                    <div className="lg:col-span-9">
+                      <div className="font-mono text-[9px] uppercase tracking-widest text-ink/50 mb-2">No. 05</div>
+                      <h3
+                        className="font-display italic font-bold text-ink text-lg lg:text-[1.375rem] leading-[1.3] mb-2 tracking-[-0.005em]"
+                        style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                      >
+                        Data Sharing based on Facial Recognition Clusters
+                      </h3>
+                      <div className="font-mono text-[10px] uppercase tracking-widest text-ink/70">
+                        VIT UNDERGRADUATE RESEARCH · <span className="text-red">FACENET</span> · <span className="text-red">CLUSTERING</span> · <span className="text-red">IMAGE MATCHING</span>
+                      </div>
+                    </div>
+                    <div className="lg:col-span-2 flex flex-col items-start lg:items-end gap-2">
+                      
+                      <a  href="#"
+                        className="inline-flex items-center justify-center bg-red text-cream font-mono text-[10px] tracking-widest uppercase px-4 py-2 hover:bg-ink transition-colors font-bold"
+                      >
+                        PUBLISHED
+                      </a>
+                      <div className="font-mono text-[9px] uppercase tracking-widest text-ink/50 text-left lg:text-right leading-tight">
+                        IJRITCC<br />JOURNAL
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </ScrollFadeIn>
+          </div>
+
+          {/* CHAPTER 03 CTA PANEL */}
+          <div className="mb-10 lg:mb-12">
+            <ScrollFadeIn>
+              <div className="bg-ink text-cream shadow-[8px_8px_0_#C8102E] border-[1.5px] border-ink p-8 md:p-12 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-8">
+
+                <div className="flex items-start gap-6 lg:gap-10">
+                  <span
+                    className="font-display italic font-black text-red text-7xl lg:text-[8rem] leading-none tracking-[-0.03em]"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    03
+                  </span>
+                  <div className="flex flex-col gap-2 max-w-[600px]">
+                    <div className="flex items-center gap-3 mb-1">
+                      <div className="w-[24px] h-[1.5px] bg-red"></div>
+                      <span className="font-mono text-[10px] uppercase tracking-widest text-red font-bold">
+                        CHAPTER 03 · THE MOVE
+                      </span>
+                    </div>
+                    <h3
+                      className="font-display italic font-black text-cream text-3xl lg:text-[2.5rem] leading-[1.05] tracking-[-0.01em]"
+                      style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                    >
+                      From Vellore to <span className="text-red">Tempe.</span>
+                    </h3>
+                    <p
+                      className="font-display italic font-normal text-cream/85 text-base lg:text-[1.0625rem] leading-[1.55] mt-2"
+                      style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                    >
+                      <span className="font-bold not-italic text-cream">August 2024.</span> The first time on the other side of the planet. ASU. The shift from doing data science to deciding where to point it.
+                    </p>
+                  </div>
+                </div>
+
+                <Link
+                  href="#the-move"
+                  scroll={false}
+                  className="inline-flex items-center justify-center px-6 lg:px-8 h-[52px] bg-cream text-ink font-mono text-[12px] uppercase tracking-[0.05em] font-bold hover:bg-red hover:text-cream transition-colors whitespace-nowrap"
+                >
+                  BEGIN CHAPTER 03 →
+                </Link>
+
+              </div>
+            </ScrollFadeIn>
+          </div>
+
+          {/* FOOTER LINE */}
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-3">
+            <div className="font-mono text-[10px] uppercase tracking-widest text-ink/50 font-medium">
+              END · CHAPTER 02 · HUSTLE &amp; RECEIPTS
+            </div>
+            <div
+              className="font-display italic font-bold text-ink text-base lg:text-[1rem] leading-tight tracking-[-0.003em]"
+              style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+            >
+              Three internships. Five papers. <span className="text-red">One arc.</span>
+            </div>
+          </div>
+
+        </div>
 
       </section>
 
       {/* ============================================================
-          SECTION 3 — THE MOVE (placeholder)
+          SECTION 3 — THE MOVE
           ============================================================ */}
       <section id="the-move" className="scroll-mt-16">
+
+        {/* TagBar */}
+        <div className="px-6 sm:px-10 lg:px-16">
+          <TagBar
+            left={<><span className="text-ink">Chapter </span><span className="text-red font-medium">03</span></>}
+            center={<span className="text-red">The Move</span>}
+            right="Tempe, Arizona · Aug 2024 — May 2026"
+          />
+        </div>
+
+        {/* Main content */}
         <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
-          <Kicker>SECTION 3 — THE MOVE · placeholder</Kicker>
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12">
+
+            {/* LEFT COLUMN */}
+            <div className="lg:col-span-3">
+
+              {/* Kicker */}
+              <div className="mb-8 lg:mb-10">
+                <Kicker>AUGUST 2024 · LANDED</Kicker>
+              </div>
+
+              {/* Headline composition: 03 + The / — Move */}
+              <div className="relative">
+                {/* Top row: 03 (red) and "The" (ink) side by side */}
+                <div className="flex items-start gap-4 lg:gap-8">
+                  <span 
+                    className="font-display italic font-black text-red text-[7rem] sm:text-[11rem] lg:text-[15rem] leading-[0.85] tracking-[-0.05em]"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    03
+                  </span>
+                  <span 
+                    className="font-display italic font-black text-ink text-[3.5rem] sm:text-[5.5rem] lg:text-[7rem] leading-[1.1] tracking-[-0.03em] mt-4 lg:mt-8"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    The
+                  </span>
+                </div>
+                
+                {/* Em dash + Move, indented to align under "The" */}
+                <div className="ml-[7.5rem] lg:ml-[17rem] -mt-4 lg:-mt-6 flex items-baseline gap-3 lg:gap-5">
+                  <span 
+                    className="font-display italic font-black text-red text-[3.5rem] sm:text-[5.5rem] lg:text-[7rem] leading-[1] tracking-[-0.03em]"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    —
+                  </span>
+                  <span 
+                    className="font-display italic font-black text-ink text-[3.5rem] sm:text-[5.5rem] lg:text-[7rem] leading-[1] tracking-[-0.03em]"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    Move
+                  </span>
+                </div>
+              </div>
+
+              {/* Body lead */}
+              <p
+                className="font-display italic font-bold text-ink text-lg sm:text-xl lg:text-[1.5rem] leading-[1.4] tracking-[-0.003em] mt-12 lg:mt-16 max-w-[640px]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                ASU. <span className="text-red">The friends in this photo.</span><br />
+                A dorm, and a stack of textbooks I didn&apos;t always open.
+              </p>
+
+              {/* Stat strip: 3 cells, no vertical dividers */}
+              <div className="mt-10 lg:mt-14 max-w-[640px] border-y border-dashed border-ink/40 grid grid-cols-3">
+                <div className="py-4 pr-4">
+                  <div className="font-mono text-[10px] uppercase tracking-[0.05em] text-red font-medium">LOCATION</div>
+                  <div className="font-mono text-[12px] uppercase tracking-[0.05em] text-ink font-medium mt-2">TEMPE, AZ</div>
+                </div>
+                <div className="py-4 px-4">
+                  <div className="font-mono text-[10px] uppercase tracking-[0.05em] text-red font-medium">YEARS</div>
+                  <div className="font-mono text-[12px] uppercase tracking-[0.05em] text-ink font-medium mt-2">2024 – 2026</div>
+                </div>
+                <div className="py-4 pl-4">
+                  <div className="font-mono text-[10px] uppercase tracking-[0.05em] text-red font-medium">WHAT</div>
+                  <div className="font-mono text-[12px] uppercase tracking-[0.05em] text-ink font-medium mt-2">THE OTHER HALF</div>
+                </div>
+              </div>
+
+              {/* Pull quote panel */}
+              <div className="mt-10 lg:mt-14 max-w-[670px]">
+                
+                <div className="mb-4 lg:mb-6">
+                  <Kicker>IN ONE LINE</Kicker>
+                </div>
+
+                <p
+                  className="font-display italic font-normal text-ink text-2xl sm:text-3xl lg:text-[2rem] leading-[1.25] tracking-[-0.005em]"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  I came in good at the technical side. <span className="text-red font-bold underline decoration-red decoration-2 underline-offset-4">The other half</span> is what I picked up here.
+                </p>
+
+              </div>
+
+              {/* What I picked up */}
+              <div className="mt-12 lg:mt-16 max-w-[760px] border-t border-dashed border-ink/40 pt-6">
+                <div className="mb-4">
+                  <Kicker>WHAT I PICKED UP</Kicker>
+                </div>
+                <p className="font-mono text-[12px] uppercase tracking-[0.05em] text-ink font-medium leading-[1.8]">
+                  A/B TESTING · EXPERIMENTATION · STATS &amp; PROBABILITY · ANALYTICAL REASONING · BUSINESS/PRODUCT SENSE
+                </p>
+                <div className="mt-6 border-b border-dashed border-ink/40"></div>
+              </div>
+
+            </div>
+
+            {/* RIGHT COLUMN — Photo */}
+            <div className="lg:col-span-2">
+              <PhotoCard
+                src="/photos/ASU%20friends.png"
+                alt="The ASU group, photographed in a mirror in Sedona, 2025"
+                width={520}
+                height={680}
+                label="THE MOVE"
+                fig="FIG. 03"
+                caption={"THE GROUP · SEDONA · 2025"}
+              />
+
+              <p
+                className="font-display italic font-normal text-ink text-base lg:text-[1.0625rem] leading-[1.5] mt-3 max-w-[520px]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                <span className="text-red font-bold italic">This is just where</span> I am right now.
+              </p>
+
+            </div>
+
+          </div>
+
+          {/* Footer line — END · CHAPTER 03 + To be continued (link) */}
+          <div className="mt-16 lg:mt-20 flex flex-col md:flex-row justify-between items-start md:items-center gap-3 border-t-[1.5px] border-ink pt-6">
+            <div className="font-mono text-[10px] uppercase tracking-widest text-ink/50 font-medium">
+              END · CHAPTER 03 · THE MOVE
+            </div>
+            <Link
+              href="#the-next"
+              scroll={false}
+              className="font-display italic font-bold text-red text-base lg:text-[1.0625rem] leading-tight tracking-[-0.003em] hover:opacity-80 transition-opacity inline-flex items-center gap-2"
+              style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+            >
+              To be Continued. <span className="text-red">↓</span>
+            </Link>
+          </div>
+
         </div>
       </section>
 
       {/* ============================================================
-          SECTION 4 — THE NEXT (placeholder)
+          SECTION 4 — WHAT'S NEXT
           ============================================================ */}
       <section id="the-next" className="scroll-mt-16">
+
+        {/* TagBar */}
+        <div className="px-6 sm:px-10 lg:px-16">
+          <TagBar
+            left={<><span className="text-ink">Chapter </span><span className="text-red font-medium">04</span></>}
+            center={<span className="text-red">What&rsquo;s Next</span>}
+            right="New York · Starting May 2026"
+          />
+        </div>
+
+        {/* Main content */}
         <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
-          <Kicker>SECTION 4 — THE NEXT · placeholder</Kicker>
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12">
+
+            {/* LEFT COLUMN */}
+            <div className="lg:col-span-3">
+
+              {/* Kicker */}
+              <div className="mb-8 lg:mb-10">
+                <Kicker>MAY 2026 · STARTING</Kicker>
+              </div>
+
+              {/* Headline composition: 04 + What's / — Next */}
+              <div className="relative">
+                {/* Top row: 04 (red) and "What's" (ink) side by side */}
+                <div className="flex items-start gap-4 lg:gap-8">
+                  <span 
+                    className="font-display italic font-black text-red text-[7rem] sm:text-[11rem] lg:text-[15rem] leading-[0.85] tracking-[-0.05em]"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    04
+                  </span>
+                  <span 
+                    className="font-display italic font-black text-ink text-[3.5rem] sm:text-[5.5rem] lg:text-[7rem] leading-[1.1] tracking-[-0.03em] mt-4 lg:mt-8"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    What&rsquo;s
+                  </span>
+                </div>
+                
+                {/* Em dash + Next, indented to align under "What's" */}
+                <div className="ml-[7.5rem] lg:ml-[17rem] -mt-4 lg:-mt-6 flex items-baseline gap-3 lg:gap-5">
+                  <span 
+                    className="font-display italic font-black text-red text-[3.5rem] sm:text-[5.5rem] lg:text-[7rem] leading-[1] tracking-[-0.03em]"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    —
+                  </span>
+                  <span 
+                    className="font-display italic font-black text-ink text-[3.5rem] sm:text-[5.5rem] lg:text-[7rem] leading-[1] tracking-[-0.03em]"
+                    style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+                  >
+                    Next
+                  </span>
+                </div>
+              </div>
+
+              {/* Body lead */}
+              <p
+                className="font-display italic font-bold text-ink text-lg sm:text-xl lg:text-[1.5rem] leading-[1.4] tracking-[-0.003em] mt-12 lg:mt-16 max-w-[640px]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                <span className="text-red">New York.</span> A new chair.<br />
+                AI Engineer at the American Arbitration Association.
+              </p>
+
+              {/* Stat strip: 3 cells */}
+              <div className="mt-10 lg:mt-14 max-w-[640px] border-y border-dashed border-ink/40 grid grid-cols-3">
+                <div className="py-4 pr-4">
+                  <div className="font-mono text-[10px] uppercase tracking-[0.05em] text-red font-medium">LOCATION</div>
+                  <div className="font-mono text-[12px] uppercase tracking-[0.05em] text-ink font-medium mt-2">NEW YORK, NY</div>
+                </div>
+                <div className="py-4 px-4">
+                  <div className="font-mono text-[10px] uppercase tracking-[0.05em] text-red font-medium">STARTING</div>
+                  <div className="font-mono text-[12px] uppercase tracking-[0.05em] text-ink font-medium mt-2">MAY 2026</div>
+                </div>
+                <div className="py-4 pl-4">
+                  <div className="font-mono text-[10px] uppercase tracking-[0.05em] text-red font-medium">ROLE</div>
+                  <div className="font-mono text-[12px] uppercase tracking-[0.05em] text-ink font-medium mt-2">AI ENGINEER</div>
+                </div>
+              </div>
+
+              {/* Pull quote panel */}
+              <div className="mt-10 lg:mt-14 max-w-[670px]">
+                
+                <div className="mb-4 lg:mb-6">
+                  <Kicker>IN ONE LINE</Kicker>
+                </div>
+
+                <p
+                  className="font-display italic font-normal text-ink text-2xl sm:text-3xl lg:text-[2rem] leading-[1.25] tracking-[-0.005em]"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  Pune <span className="text-red">→</span> Vellore <span className="text-red">→</span> Tempe <span className="text-red">→</span> <span className="text-red font-bold">New York.</span>
+                </p>
+
+              </div>
+
+              {/* The Work Ahead */}
+              <div className="mt-12 lg:mt-16 max-w-[760px] border-t border-dashed border-ink/40 pt-6">
+                <div className="mb-4">
+                  <Kicker>THE WORK AHEAD</Kicker>
+                </div>
+                <p className="font-mono text-[12px] uppercase tracking-[0.05em] text-ink font-medium leading-[1.8]">
+                  AI ENGINEERING · APPLIED ML · LLM SYSTEM · PRODUCTION · LEARNING ON THE JOB
+                </p>
+                <div className="mt-6 border-b border-dashed border-ink/40"></div>
+              </div>
+
+            </div>
+
+            {/* RIGHT COLUMN — Photo */}
+            <div className="lg:col-span-2">
+              <PhotoCard
+                src="/photos/Veer%20NY.png"
+                alt="Veer at the New York skyline, WTC, 2025"
+                width={520}
+                height={680}
+                label="WHAT'S NEXT"
+                fig="FIG. 04"
+                caption={"NEW YORK · WTC · 2025"}
+              />
+
+              <p
+                className="font-display italic font-bold text-red text-base lg:text-[1.0625rem] leading-[1.5] mt-3 max-w-[520px]"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                The skyline <span className="text-ink not-italic font-normal italic">from the other side.</span>
+              </p>
+
+            </div>
+
+          </div>
+
+          {/* Footer line — BEGIN · CHAPTER 04 + To be Written (static) */}
+          <div className="mt-16 lg:mt-20 flex flex-col md:flex-row justify-between items-start md:items-center gap-3 border-t-[1.5px] border-ink pt-6">
+            <div className="font-mono text-[10px] uppercase tracking-widest text-ink/50 font-medium">
+              BEGIN · CHAPTER 04 · WHAT&rsquo;S NEXT
+            </div>
+            <div
+              className="font-display italic font-bold text-red text-base lg:text-[1.0625rem] leading-tight tracking-[-0.003em]"
+              style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+            >
+              To be Written.
+            </div>
+          </div>
+
         </div>
       </section>
+
+      {/* ============================================================
+          SECTION 5 — CLOSING · The Match Programme
+          ============================================================ */}
+      <section id="closing" className="scroll-mt-16">
+
+        {/* TagBar */}
+        <div className="px-6 sm:px-10 lg:px-16">
+          <TagBar
+            left={<span className="text-red font-medium">CLOSING</span>}
+            center={<span className="text-ink">MATCH PROGRAMME</span>}
+            right={<><span className="text-ink">TWO PINNACLES · </span><span className="text-ink">ONE ANTHEM</span></>}
+          />
+        </div>
+
+        {/* Main content */}
+        <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16">
+
+          {/* HERO — centered */}
+          <div className="flex flex-col items-center text-center mb-12 lg:mb-16 max-w-[1400px] mx-auto">
+            
+            <div className="flex items-center gap-4 mb-6">
+              <div className="w-[24px] h-[1.5px] bg-red"></div>
+              <Kicker>WHY THIS IS CALLED WHAT IT IS</Kicker>
+              <div className="w-[24px] h-[1.5px] bg-red"></div>
+            </div>
+
+            <h2
+              className="font-display italic font-black text-ink text-5xl sm:text-7xl lg:text-[7rem] leading-[0.95] tracking-[-0.03em]"
+              style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+            >
+              Dream <span className="text-red">Seasons.</span>
+            </h2>
+
+            <p className="font-mono text-[11px] uppercase tracking-widest text-ink/60 font-medium mt-6">
+              THE PORTFOLIO IS NAMED AFTER THEM
+            </p>
+          </div>
+
+          {/* TWO MATCH CARDS — side by side */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 mb-12 lg:mb-16 max-w-[1400px] mx-auto">
+
+            {/* MATCH 1 — Cavaliers vs Warriors */}
+            <div>
+              <div className="flex justify-between items-baseline mb-4 pb-2 border-b border-dashed border-ink/30">
+                <div className="font-mono text-[10px] uppercase tracking-widest text-red font-bold">
+                  NBA FINALS · GAME 7
+                </div>
+                <div className="font-mono text-[10px] uppercase tracking-widest text-ink/70 font-medium">
+                  JUNE 19, 2016
+                </div>
+              </div>
+
+              <PhotoCard
+                src="/photos/LeBron%20block.png"
+                alt="LeBron James, the block — Game 7, NBA Finals 2016"
+                width={680}
+                height={460}
+              />
+
+              <div className="mt-6 flex justify-between items-baseline pb-2 border-b border-dashed border-ink/30">
+                <span
+                  className="font-display italic font-black text-red text-xl lg:text-2xl tracking-tight"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  CAVALIERS
+                </span>
+                <span
+                  className="font-display italic font-black text-ink text-xl lg:text-2xl tracking-tight"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  93 - 89
+                </span>
+                <span
+                  className="font-display italic font-black text-ink text-xl lg:text-2xl tracking-tight"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  WARRIORS
+                </span>
+              </div>
+
+              <p
+                className="font-display italic font-normal text-ink text-sm lg:text-[15px] leading-[1.5] mt-4"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                <span className="font-bold not-italic">Down 3–1 in the series.</span> Iguodala to Curry, back to Iguodala, up for the layup... <span className="text-red font-bold">OH! Blocked by James!</span>
+              </p>
+            </div>
+
+            {/* MATCH 2 — Liverpool vs Tottenham */}
+            <div>
+              <div className="flex justify-between items-baseline mb-4 pb-2 border-b border-dashed border-ink/30">
+                <div className="font-mono text-[10px] uppercase tracking-widest text-red font-bold">
+                  UEFA CHAMPIONS LEAGUE FINAL
+                </div>
+                <div className="font-mono text-[10px] uppercase tracking-widest text-ink/70 font-medium">
+                  JUNE 01, 2019
+                </div>
+              </div>
+
+              <PhotoCard
+                src="/photos/Liverpool.png"
+                alt="Liverpool team photo — UCL Final 2019"
+                width={680}
+                height={460}
+              />
+
+              <div className="mt-6 flex justify-between items-baseline pb-2 border-b border-dashed border-ink/30">
+                <span
+                  className="font-display italic font-black text-red text-xl lg:text-2xl tracking-tight"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  LIVERPOOL
+                </span>
+                <span
+                  className="font-display italic font-black text-ink text-xl lg:text-2xl tracking-tight"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  2 - 0
+                </span>
+                <span
+                  className="font-display italic font-black text-ink text-xl lg:text-2xl tracking-tight"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  TOTTENHAM
+                </span>
+              </div>
+
+              <p
+                className="font-display italic font-normal text-ink text-sm lg:text-[15px] leading-[1.5] mt-4"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                Two weeks after coming back from <span className="font-bold not-italic">3–0 down to Barcelona in the semi final.</span> <span className="text-red font-bold">Corner taken quickly... Origi!</span>
+              </p>
+            </div>
+
+          </div>
+
+          {/* THE ANTHEM — dark panel with red shadow */}
+          <div className="bg-ink text-cream shadow-[8px_8px_0_#C8102E] border-[1.5px] border-ink py-10 lg:py-14 px-8 mb-12 lg:mb-16 text-center max-w-[1400px] mx-auto">
+            <div className="font-mono text-[10px] uppercase tracking-widest text-red font-bold mb-4">
+              THE ANTHEM
+            </div>
+            <h3
+              className="font-display italic font-black text-cream text-3xl sm:text-5xl lg:text-[3.5rem] leading-tight tracking-[-0.01em]"
+              style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
+            >
+              You&rsquo;ll Never <span className="text-red">Walk Alone.</span>
+            </h3>
+            <p
+              className="font-display italic font-normal text-cream/70 text-sm lg:text-base mt-4 max-w-[640px] mx-auto"
+              style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+            >
+              Sung at Anfield before every match · the line that holds the whole thing together
+            </p>
+          </div>
+
+          {/* GET IN TOUCH — contact card */}
+          <div className="max-w-[1400px] mx-auto">
+            <div className="flex items-center gap-4 mb-8">
+              <div className="w-[30px] h-[1.5px] bg-red"></div>
+              <Kicker>GET IN TOUCH</Kicker>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-8 border-t-[1.5px] border-ink pt-6">
+              
+              <div>
+                <div className="font-mono text-[10px] uppercase tracking-widest text-red font-bold mb-2">
+                  EMAIL
+                </div>
+                
+                <a  href="mailto:veersanghavi8@gmail.com"
+                  className="font-display italic font-bold text-ink text-base lg:text-[1.0625rem] leading-tight tracking-[-0.005em] hover:text-red transition-colors break-all"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  veersanghavi8@gmail.com
+                </a>
+              </div>
+
+              <div>
+                <div className="font-mono text-[10px] uppercase tracking-widest text-red font-bold mb-2">
+                  LINKEDIN
+                </div>
+                
+                <a  href="https://linkedin.com/in/veer-sanghavi"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-display italic font-bold text-ink text-base lg:text-[1.0625rem] leading-tight tracking-[-0.005em] hover:text-red transition-colors"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  /veer-sanghavi
+                </a>
+              </div>
+
+              <div>
+                <div className="font-mono text-[10px] uppercase tracking-widest text-red font-bold mb-2">
+                  GITHUB
+                </div>
+                
+                <a  href="https://github.com/veer64"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-display italic font-bold text-ink text-base lg:text-[1.0625rem] leading-tight tracking-[-0.005em] hover:text-red transition-colors"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  /veer64
+                </a>
+              </div>
+
+              <div>
+                <div className="font-mono text-[10px] uppercase tracking-widest text-red font-bold mb-2">
+                  PHONE
+                </div>
+                
+                <a  href="tel:+16028209860"
+                  className="font-display italic font-bold text-ink text-base lg:text-[1.0625rem] leading-tight tracking-[-0.005em] hover:text-red transition-colors"
+                  style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+                >
+                  +1 · 602 · 820 · 9860
+                </a>
+              </div>
+
+            </div>
+
+            <div className="flex justify-end mt-12 lg:mt-16">
+              <div
+                className="font-display italic font-black text-red text-2xl lg:text-3xl tracking-tight"
+                style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
+              >
+                YNWA
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+      
 
     </>
   );
