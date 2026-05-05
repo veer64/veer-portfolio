@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { ModalityCard, DualEncoderAnimation, DynamicCutoffAnimation, OverlapVennAnimation } from '@/components/HustleAnimations';
 import { ScannerFace, ScrollFadeIn, PipelineDemo, FlickerNumber } from '@/components/TechMahindraAnimations';
 import { TredencePipelineDemo } from '@/components/TredenceAnimations';
+import ChooseYourRead from '@/components/ChooseYourRead';
 export default function Home() {
   return (
     <>
@@ -79,7 +80,7 @@ export default function Home() {
 
               {/* CTA button — anchor link to #roots */}
               <Link
-                href="#roots"
+                href="#choose-your-read"
                 scroll={false}
                 className="inline-flex items-center justify-center gap-2 mt-8 lg:mt-10 w-[180px] h-[44px] bg-ink text-cream font-mono italic text-[11px] uppercase tracking-[0.025em] font-extrabold hover:opacity-90 transition-opacity"
               >
@@ -107,6 +108,11 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* ============================================================
+          CHOOSE YOUR READ — between cover and chapters
+          ============================================================ */}
+      <ChooseYourRead />
 
       {/* ============================================================
           SECTION 1 — ROOTS · Frame 1: Brother in Kashmir
