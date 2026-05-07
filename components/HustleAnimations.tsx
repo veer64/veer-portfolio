@@ -34,37 +34,37 @@ export function ModalityCard({
     <motion.div
       whileHover={{ y: -4 }}
       transition={{ duration: 0.2 }}
-      className={`border-[1.5px] ${borderColor} bg-cream p-6 lg:p-8 flex flex-col items-center text-center`}
+      className={`border-[1.5px] ${borderColor} bg-cream p-8 lg:p-10 flex flex-col items-center text-center`}
     >
       {/* Icon circle */}
-      <div className={`w-16 h-16 rounded-full border-[1.5px] border-ink flex items-center justify-center mb-6 bg-beige ${iconColor}`}>
-        <IconEl size={26} />
+      <div className={`w-20 h-20 rounded-full border-[1.5px] border-ink flex items-center justify-center mb-7 bg-beige ${iconColor}`}>
+        <IconEl size={34} />
       </div>
 
       {/* Title */}
       <h3
-        className="font-display italic font-bold text-ink text-xl lg:text-[1.375rem] leading-tight"
+        className="font-display italic font-bold text-ink text-2xl lg:text-3xl leading-tight"
         style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
       >
         {title}
       </h3>
 
       {/* Subtitle */}
-      <p className="font-mono text-[10px] uppercase tracking-[0.05em] text-soft-ink font-medium mt-2">
+      <p className="font-mono text-[13px] uppercase tracking-[0.05em] text-soft-ink font-medium mt-3">
         {subtitle}
       </p>
 
       {/* Dashed divider */}
-      <div className="w-full border-t border-dashed border-ink/30 my-5" aria-hidden="true" />
+      <div className="w-full border-t border-dashed border-ink/30 my-6" aria-hidden="true" />
 
       {/* Problem label */}
-      <div className="font-mono text-[11px] uppercase tracking-[0.04em] text-red font-bold mb-3">
+      <div className="font-mono text-[13px] uppercase tracking-[0.04em] text-red font-bold mb-4">
         {problem}
       </div>
 
       {/* Description */}
       <p
-        className="font-display italic font-normal text-ink text-sm lg:text-base leading-[1.45]"
+        className="font-display italic font-normal text-ink text-base lg:text-lg leading-[1.5]"
         style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
       >
         {description}

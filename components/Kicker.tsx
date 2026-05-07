@@ -12,7 +12,7 @@ export default function Kicker({ children, align = 'left' }: KickerProps) {
     return (
       <div className="flex justify-center items-center gap-[0.8rem]">
         {redLine}
-        <span className="font-mono text-[0.62rem] uppercase tracking-[0.3em] text-red font-bold">
+        <span className="font-mono text-[0.75rem] uppercase tracking-[0.3em] text-red font-bold">
           {children}
         </span>
         {redLine}
@@ -23,7 +23,7 @@ export default function Kicker({ children, align = 'left' }: KickerProps) {
   if (align === 'right') {
     return (
       <div className="flex items-center gap-[0.8rem] justify-end">
-        <span className="font-mono text-[0.62rem] uppercase tracking-[0.3em] text-red font-bold">
+        <span className="font-mono text-[0.75rem] uppercase tracking-[0.3em] text-red font-bold">
           {children}
         </span>
         {redLine}
@@ -35,7 +35,7 @@ export default function Kicker({ children, align = 'left' }: KickerProps) {
   return (
     <div className="flex items-center gap-[0.8rem]">
       {redLine}
-      <span className="font-mono text-[0.62rem] uppercase tracking-[0.3em] text-red font-bold">
+      <span className="font-mono text-[0.75rem] uppercase tracking-[0.3em] text-red font-bold">
         {children}
       </span>
     </div>

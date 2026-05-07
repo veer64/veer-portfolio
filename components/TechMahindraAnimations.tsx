@@ -25,7 +25,7 @@ export function ScannerFace({ src, alt, label, isReal, delay = 0 }: ScannerFaceP
       initial={{ opacity: 0, scale: 0.95 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{ duration: 0.6, delay }}
-      className="relative w-[180px] h-[225px] md:w-[220px] md:h-[275px] shadow-[8px_8px_0_#C8102E] border border-ink bg-ink cursor-crosshair group overflow-hidden"
+      className="relative w-[230px] h-[290px] md:w-[290px] md:h-[365px] shadow-[8px_8px_0_#C8102E] border border-ink bg-ink cursor-crosshair group overflow-hidden"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
@@ -34,7 +34,7 @@ export function ScannerFace({ src, alt, label, isReal, delay = 0 }: ScannerFaceP
         alt={alt}
         fill
         className="object-cover grayscale-[30%] group-hover:grayscale-0 transition-all duration-700"
-        sizes="(max-width: 768px) 180px, 220px"
+        sizes="(max-width: 768px) 230px, 290px"
       />
 
       {/* Label tab (A or B) */}
@@ -165,7 +165,7 @@ export function FlickerNumber() {
         setDisplay(random);
       } else {
         // Settle on final value
-        setDisplay('99.91');
+        setDisplay('90.00');
         clearInterval(interval);
       }
     }, 50);
@@ -413,16 +413,16 @@ export function PipelineDemo() {
 
         </div>
 
-        {/* Bottom metadata */}
-        <div className="w-full max-w-[500px] mt-8 flex justify-between items-center font-mono text-[9px] tracking-widest uppercase">
+       {/* Bottom metadata */}
+        <div className="w-full max-w-[600px] mt-10 flex justify-between items-center font-mono text-[12px] tracking-widest uppercase gap-4">
           <div className="text-ink font-light max-w-[60%] leading-tight">
             Dataset · <span className="font-medium">5,000 StyleGAN2 faces + 5,000 CineFace10 celebrity photos</span>
           </div>
           <div
-            className="font-display italic font-black text-[12px] lowercase tracking-normal text-ink text-right"
+            className="font-display italic font-black text-[18px] lowercase tracking-normal text-ink text-right max-w-[200px] ml-auto"
             style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
           >
-            The generator<br />gives itself away.
+            The generator gives itself away.
           </div>
         </div>
       </div>

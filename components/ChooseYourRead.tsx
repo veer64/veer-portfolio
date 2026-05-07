@@ -3,6 +3,8 @@
 import React, { useState, useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import Link from 'next/link';
+import TagBar from './TagBar';
+
 
 interface LaneCardProps {
   delay: number;
@@ -84,21 +86,18 @@ function LaneCard({
 
         {/* Hero text */}
         <h3
-          className={`relative z-10 font-display italic leading-[1.1] mb-6 transition-colors duration-[400ms] ${
+          className={`relative z-10 font-display italic font-black text-3xl sm:text-4xl lg:text-[3.25rem] leading-[1.1] tracking-[-0.03em] mb-6 transition-colors duration-[400ms] ${
             isHovered ? 'text-cream' : 'text-ink'
           }`}
-          style={{
-            fontSize: 'clamp(2rem, 4vw, 3rem)',
-            fontVariationSettings: '"opsz" 144, "SOFT" 0',
-          }}
+          style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
         >
           {hero}
         </h3>
 
         {/* Body */}
         <p
-          className={`relative z-10 font-display italic text-lg leading-[1.7] mb-8 transition-colors duration-[400ms] ${
-            isHovered ? 'text-cream' : 'text-soft-ink'
+          className={`relative z-10 font-display italic font-normal text-base lg:text-lg leading-[1.5] mb-8 transition-colors duration-[400ms] ${
+            isHovered ? 'text-cream/80' : 'text-soft-ink'
           }`}
           style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
         >
@@ -149,7 +148,7 @@ export default function ChooseYourRead() {
     <section
       ref={sectionRef}
       id="choose-your-read"
-      className="scroll-mt-16 relative w-full py-24 md:py-32 overflow-hidden bg-beige"
+      className="scroll-mt-16 relative w-full pt-10 pb-24 md:pt-14 md:pb-32 overflow-hidden bg-beige"
     >
       {/* Decorative oversized 01/02 numbers in background */}
       <div
@@ -173,14 +172,16 @@ export default function ChooseYourRead() {
         02
       </div>
 
-      <div className="w-full max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 relative z-10">
+      {/* Tag Bar — outside the capped wrapper, matches Cover spec exactly */}
+      <div className="px-6 sm:px-10 lg:px-16 relative z-10">
+        <TagBar
+          left="FOR THE READER"
+          center="CHOOSE YOUR READ"
+          right="TWO LANES · ONE STORY"
+        />
+      </div>
 
-        {/* Tag Bar (matches existing TagBar component visually but inline for layout flexibility) */}
-        <div className="grid grid-cols-3 gap-4 pb-12 md:pb-16 font-mono text-xs tracking-[0.08em] uppercase">
-          <div className="text-red">For The Reader</div>
-          <div className="text-center text-ink">Choose Your Read</div>
-          <div className="text-right text-ink">Two Lanes · One Story</div>
-        </div>
+      <div className="w-full max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 relative z-10 pt-12 md:pt-16">
 
         {/* Kicker + Headline */}
         <motion.div
@@ -196,11 +197,8 @@ export default function ChooseYourRead() {
           </div>
 
           <h2
-            className="font-display italic text-ink leading-[1.1]"
-            style={{
-              fontSize: 'clamp(2.5rem, 5vw, 4rem)',
-              fontVariationSettings: '"opsz" 144, "SOFT" 0',
-            }}
+            className="font-display italic font-black text-ink text-[3.5rem] sm:text-[5.5rem] lg:text-[7rem] leading-[1.1] tracking-[-0.03em]"
+            style={{ fontVariationSettings: '"opsz" 144, "SOFT" 0' }}
           >
             Both Versions Work
           </h2>
@@ -244,26 +242,27 @@ export default function ChooseYourRead() {
           initial={{ opacity: 0, y: 20 }}
           animate={isVisible ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.7, ease: [0.4, 0, 0.2, 1] }}
-          className="text-center pt-8 border-t border-ink/15"
+          className="text-center pt-16 lg:pt-20 border-t border-ink/15 mt-6 lg:mt-10"
         >
           <div className="mb-3 font-mono text-[11px] tracking-[0.12em] uppercase text-soft-ink/60">
             Or, just scanning?
           </div>
           <div className="flex items-center justify-center gap-6 flex-wrap">
             
-            <a>  href="https://linkedin.com/in/veer-sanghavi"
+            <a  href="https://linkedin.com/in/veer-sanghavi"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3 border border-ink text-ink hover:bg-red hover:border-red hover:text-cream transition-colors duration-300 font-mono text-sm tracking-[0.08em] uppercase no-underline"
-            
+            >
               → LinkedIn
             </a>
+
             
-            <a>  href="/files/veer-resume.pdf"
+            <a  href="/files/veer-resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3 border border-ink text-ink hover:bg-red hover:border-red hover:text-cream transition-colors duration-300 font-mono text-sm tracking-[0.08em] uppercase no-underline"
-            
+            >
               → Résumé PDF
             </a>
           </div>

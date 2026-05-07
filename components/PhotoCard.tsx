@@ -61,7 +61,7 @@ export default function PhotoCard({
 
         {/* Optional label tab — top-left */}
         {label && (
-          <div className={`absolute top-[20px] left-[16px] ${tabBg} px-3 py-1`}>
+          <div className={`absolute top-[20px] left-[16px] ${tabBg} px-3 py-[6px] flex items-center justify-center leading-none`}>
             <span className={`font-mono text-[9px] uppercase tracking-[0.09em] ${tabText} font-extrabold`}>
               {label}
             </span>
@@ -85,7 +85,7 @@ export default function PhotoCard({
             <div className="mt-6 w-[40px] h-[2px] bg-red" aria-hidden="true"></div>
           )}
           <p
-            className={`${captionRule ? 'mt-3' : 'mt-6'} font-display italic font-black text-ink text-[1rem] leading-[1.25]`}
+            className={`${captionRule ? 'mt-3' : 'mt-6'} font-display italic font-black text-ink text-[20px] leading-[1.3]`}
             style={{ 
               fontVariationSettings: '"opsz" 72, "SOFT" 0',
               maxWidth: `${width}px`,
