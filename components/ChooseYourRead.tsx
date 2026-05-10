@@ -2,9 +2,8 @@
 
 import React, { useState, useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import Link from 'next/link';
 import TagBar from './TagBar';
-
+import { scrollToSection } from '@/lib/scrollToSection';
 
 interface LaneCardProps {
   delay: number;
@@ -16,7 +15,7 @@ interface LaneCardProps {
   body: string;
   tags: string[];
   ctaText: string;
-  ctaHref: string;
+  targetHash: string;
   accent: 'top' | 'bottom';
 }
 
@@ -30,10 +29,14 @@ function LaneCard({
   body,
   tags,
   ctaText,
-  ctaHref,
+  targetHash,
   accent,
 }: LaneCardProps) {
   const [isHovered, setIsHovered] = useState(false);
+
+  const handleScroll = () => {
+  scrollToSection(targetHash);
+};
 
   return (
     <motion.div
@@ -42,7 +45,6 @@ function LaneCard({
       transition={{ duration: 0.8, delay, ease: [0.4, 0, 0.2, 1] }}
       className={`relative ${accent === 'bottom' ? 'lg:mt-12' : ''}`}
     >
-      {/* Decorative oversized lane number behind card */}
       <div
         className="absolute -top-6 -left-2 md:-left-4 pointer-events-none select-none font-display italic font-black text-red leading-none z-0"
         style={{
@@ -54,20 +56,21 @@ function LaneCard({
         {laneNumber}
       </div>
 
-      <Link
-        href={ctaHref}
-        scroll={false}
+      <button
+        type="button"
+        onClick={handleScroll}
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
-        className={`block no-underline relative border-[3px] border-ink p-8 lg:p-10 transition-all duration-[400ms] ease-[cubic-bezier(0.4,0,0.2,1)] ${
+        className={`block w-full text-left no-underline relative border-[3px] border-ink p-8 lg:p-10 transition-all duration-[400ms] ease-[cubic-bezier(0.4,0,0.2,1)] cursor-pointer ${
           isHovered ? 'bg-ink -translate-x-[2px] -translate-y-[2px]' : 'bg-cream'
         }`}
         style={{
-          boxShadow: isHovered ? '14px 14px 0 0 var(--color-red)' : '12px 12px 0 0 var(--color-red)',
+          boxShadow: isHovered
+            ? '14px 14px 0 0 var(--color-red)'
+            : '12px 12px 0 0 var(--color-red)',
           zIndex: 1,
         }}
       >
-        {/* Label + Reading time */}
         <div className="flex items-start justify-between mb-8 relative z-10">
           <div className="font-mono text-[11px] tracking-[0.12em] uppercase text-red font-medium">
             LANE {laneNumber} ·{' '}
@@ -75,6 +78,7 @@ function LaneCard({
               {label}
             </span>
           </div>
+
           <div
             className={`font-mono text-[11px] tracking-[0.12em] uppercase font-medium px-3 py-1 transition-all duration-[400ms] ${
               isHovered ? 'bg-red text-cream' : 'bg-transparent text-ink'
@@ -84,7 +88,6 @@ function LaneCard({
           </div>
         </div>
 
-        {/* Hero text */}
         <h3
           className={`relative z-10 font-display italic font-black text-3xl sm:text-4xl lg:text-[3.25rem] leading-[1.1] tracking-[-0.03em] mb-6 transition-colors duration-[400ms] ${
             isHovered ? 'text-cream' : 'text-ink'
@@ -94,7 +97,6 @@ function LaneCard({
           {hero}
         </h3>
 
-        {/* Body */}
         <p
           className={`relative z-10 font-display italic font-normal text-base lg:text-lg leading-[1.5] mb-8 transition-colors duration-[400ms] ${
             isHovered ? 'text-cream/80' : 'text-soft-ink'
@@ -104,7 +106,6 @@ function LaneCard({
           {body}
         </p>
 
-        {/* Tag pills */}
         <div className="flex flex-wrap gap-2 mb-8 relative z-10">
           {tags.map((tag, idx) => (
             <div
@@ -120,7 +121,6 @@ function LaneCard({
           ))}
         </div>
 
-        {/* CTA arrow */}
         <div
           className={`flex items-center gap-3 relative z-10 font-mono text-[15px] tracking-[0.08em] uppercase font-bold transition-colors duration-[400ms] ${
             isHovered ? 'text-red' : 'text-ink'
@@ -135,7 +135,7 @@ function LaneCard({
           />
           {ctaText}
         </div>
-      </Link>
+      </button>
     </motion.div>
   );
 }
@@ -150,7 +150,6 @@ export default function ChooseYourRead() {
       id="choose-your-read"
       className="scroll-mt-16 relative w-full pt-10 pb-24 md:pt-14 md:pb-32 overflow-hidden bg-beige"
     >
-      {/* Decorative oversized 01/02 numbers in background */}
       <div
         className="absolute top-12 left-0 pointer-events-none select-none text-red font-display italic font-black leading-none"
         style={{
@@ -161,6 +160,7 @@ export default function ChooseYourRead() {
       >
         01
       </div>
+
       <div
         className="absolute bottom-12 right-0 pointer-events-none select-none text-red font-display italic font-black leading-none"
         style={{
@@ -172,7 +172,6 @@ export default function ChooseYourRead() {
         02
       </div>
 
-      {/* Tag Bar — outside the capped wrapper, matches Cover spec exactly */}
       <div className="px-6 sm:px-10 lg:px-16 relative z-10">
         <TagBar
           left="FOR THE READER"
@@ -182,8 +181,6 @@ export default function ChooseYourRead() {
       </div>
 
       <div className="w-full max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16 relative z-10 pt-12 md:pt-16">
-
-        {/* Kicker + Headline */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={isVisible ? { opacity: 1, y: 0 } : {}}
@@ -204,7 +201,6 @@ export default function ChooseYourRead() {
           </h2>
         </motion.div>
 
-        {/* Two lane cards */}
         <div className="relative mb-12 md:mb-16">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
             <LaneCard
@@ -217,7 +213,7 @@ export default function ChooseYourRead() {
               body="Everything I'd say over coffee."
               tags={['Roots', 'Hustle', 'The Move', "What's Next", 'Closing']}
               ctaText="Read From The Top"
-              ctaHref="#roots"
+              targetHash="#roots"
               accent="top"
             />
 
@@ -231,13 +227,12 @@ export default function ChooseYourRead() {
               body="For the read where the work is the point."
               tags={['New York Life', 'Tech Mahindra', 'Tredence', "What's Next"]}
               ctaText="Jump To The Work"
-              ctaHref="#hustle"
+              targetHash="#hustle"
               accent="bottom"
             />
           </div>
         </div>
 
-        {/* Escape hatch — LinkedIn / Resume */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={isVisible ? { opacity: 1, y: 0 } : {}}
@@ -247,9 +242,10 @@ export default function ChooseYourRead() {
           <div className="mb-3 font-mono text-[11px] tracking-[0.12em] uppercase text-soft-ink/60">
             Or, just scanning?
           </div>
+
           <div className="flex items-center justify-center gap-6 flex-wrap">
-            
-            <a  href="https://linkedin.com/in/veer-sanghavi"
+            <a
+              href="https://linkedin.com/in/veer-sanghavi"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3 border border-ink text-ink hover:bg-red hover:border-red hover:text-cream transition-colors duration-300 font-mono text-sm tracking-[0.08em] uppercase no-underline"
@@ -257,8 +253,8 @@ export default function ChooseYourRead() {
               → LinkedIn
             </a>
 
-            
-            <a  href="/files/veer-resume.pdf"
+            <a
+              href="/Files/Veer_Resume_AI.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3 border border-ink text-ink hover:bg-red hover:border-red hover:text-cream transition-colors duration-300 font-mono text-sm tracking-[0.08em] uppercase no-underline"
@@ -267,7 +263,6 @@ export default function ChooseYourRead() {
             </a>
           </div>
         </motion.div>
-
       </div>
     </section>
   );

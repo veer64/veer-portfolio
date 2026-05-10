@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fraunces, JetBrains_Mono, Inter } from "next/font/google";
 import "./globals.css";
 import Masthead from "@/components/Masthead";
+import ZoomWrapper from "@/components/ZoomWrapper";
 
 const fraunces = Fraunces({
   variable: "--font-fraunces",
@@ -39,8 +40,11 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col">
         <Masthead />
-        {children}
+          <ZoomWrapper>
+            {children}
+          </ZoomWrapper>
       </body>
+
     </html>
   );
 }
