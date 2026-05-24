@@ -24,8 +24,34 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://veer-sanghavi-64.vercel.app"),
   title: "Veer Sanghavi · The Comeback Kid",
-  description: "Vol. 01 · A portfolio.",
+  description:
+    "Vol. 01 · A portfolio by Veer Sanghavi. AI Engineer working with LLMs, RAG, agents, and computer vision. Currently at the American Arbitration Association, previously New York Life.",
+  openGraph: {
+    title: "Veer Sanghavi · The Comeback Kid",
+    description:
+      "Vol. 01 · A portfolio. AI Engineer working with LLMs, RAG, agents, and computer vision.",
+    url: "https://veer-sanghavi-64.vercel.app",
+    siteName: "Veer Sanghavi · Portfolio",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Veer Sanghavi · The Comeback Kid · Vol. 01",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Veer Sanghavi · The Comeback Kid",
+    description:
+      "Vol. 01 · A portfolio. AI Engineer working with LLMs, RAG, agents, and computer vision.",
+    images: ["/og-image.png"],
+  },
 };
 
 export default function RootLayout({
