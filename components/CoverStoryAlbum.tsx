@@ -182,7 +182,7 @@ function AlbumCard({
             id={backId}
             className="absolute inset-0 flex flex-col p-6 lg:p-7 bg-ink text-cream border-[1.5px] border-ink shadow-[12px_12px_0_#C8102E] backface-hidden rotate-y-180 transition-opacity duration-300 motion-reduce:rotate-y-0 motion-reduce:opacity-0 motion-reduce:group-aria-pressed:opacity-100"
           >
-            <span className="block font-mono text-[9px] uppercase tracking-[0.09em] text-red font-extrabold">
+            <span className="block font-mono text-[11px] uppercase tracking-[0.09em] text-[#F1556E] font-extrabold">
               {card.label}
             </span>
             {/* Stat and copy, centred in the space between the label and the footer */}
