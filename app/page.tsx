@@ -26,17 +26,17 @@ export default function Home() {
 
       <ChooseYourRead />
 
-      <SectionBreak label="Cover Story" />
-
-      <section id="cover-story" className="page-section">
-        <CoverStory />
-      </section>
-
       <section id="roots" className="page-section">
         <RootsBrother />
         <RootsSophomoreSenior />
         <RootsTwoEducations />
         <RootsReceipts />
+      </section>
+
+      <SectionBreak label="Cover Story" />
+
+      <section id="cover-story" className="page-section">
+        <CoverStory />
       </section>
 
       <section id="hustle" className="page-section">

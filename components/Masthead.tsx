@@ -16,14 +16,14 @@ export default function Masthead() {
       subtitle: 'Half data scientist. Half AI engineer.',
     },
     {
-      label: '★ Copilot',
-      hash: '#cover-story',
-      subtitle: 'The flagship: an AI agent for FPL',
-    },
-    {
       label: '01 Roots',
       hash: '#roots',
       subtitle: "Where I'm from",
+    },
+    {
+      label: '★ Copilot',
+      hash: '#cover-story',
+      subtitle: 'The flagship: an AI agent for FPL',
     },
     {
       label: '02 Hustle',

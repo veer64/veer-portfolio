@@ -365,7 +365,8 @@ export default function CoverStory() {
           />
         </motion.div>
 
-        <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-24 md:pb-32 max-w-[1400px] mx-auto">
+        {/* pb-12 lg:pb-16: same gap to the Hustle TagBar as the end of Roots had on main */}
+        <div className="px-6 sm:px-10 lg:px-16 pt-12 lg:pt-16 pb-12 lg:pb-16 max-w-[1400px] mx-auto">
           {/* HERO */}
           <div ref={hero2Ref}>
             <motion.div className="mb-10 lg:mb-12" {...fadeUp(hero2InView, 0.1)}>
@@ -626,23 +627,24 @@ export default function CoverStory() {
               className="font-display italic font-normal text-ink text-2xl lg:text-[1.75rem] leading-[1.4] max-w-[600px]"
               style={OPSZ_72}
             >
-              That&apos;s the flagship. <span className="text-red font-bold">Turn the page</span> for how I got here.
+              That&apos;s the flagship. <span className="text-red font-bold">Turn the page</span> for the internships that
+              led here.
             </p>
 
             <div className="flex flex-wrap gap-4">
               <button
                 type="button"
-                onClick={() => scrollToSection('#roots')}
-                className="inline-flex items-center justify-center gap-2 px-6 h-[44px] bg-ink text-cream font-mono text-[11px] uppercase tracking-[0.05em] font-medium hover:opacity-90 transition-opacity cursor-pointer"
-              >
-                <span className="text-red">↓</span> START AT THE ROOTS
-              </button>
-              <button
-                type="button"
                 onClick={() => scrollToSection('#hustle')}
                 className="inline-flex items-center justify-center gap-2 px-6 h-[44px] bg-ink text-cream font-mono text-[11px] uppercase tracking-[0.05em] font-medium hover:opacity-90 transition-opacity cursor-pointer"
               >
-                <span className="text-red">→</span> SKIP TO THE INTERNSHIPS
+                <span className="text-red">↓</span> ON TO THE INTERNSHIPS
+              </button>
+              <button
+                type="button"
+                onClick={() => scrollToSection('#roots')}
+                className="inline-flex items-center justify-center gap-2 px-6 h-[44px] bg-ink text-cream font-mono text-[11px] uppercase tracking-[0.05em] font-medium hover:opacity-90 transition-opacity cursor-pointer"
+              >
+                <span className="text-red">↑</span> BACK TO THE ROOTS
               </button>
             </div>
           </motion.div>

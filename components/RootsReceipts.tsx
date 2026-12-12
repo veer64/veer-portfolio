@@ -217,10 +217,10 @@ export default function RootsReceipts() {
 
                 <button
                   type="button"
-                  onClick={() => scrollToSection('#hustle')}
+                  onClick={() => scrollToSection('#cover-story')}
                   className="ml-20 inline-flex items-center justify-center px-5 h-[46px] bg-ink text-cream font-mono text-[13px] uppercase tracking-[0.03em] font-medium hover:opacity-90 transition-opacity cursor-pointer"
                 >
-                  <span className="text-red">02 →</span>&nbsp;<span>THE HUSTLE</span>
+                  <span className="text-red">★ →</span>&nbsp;<span>THE COVER STORY</span>
                 </button>
               </div>
             </motion.div>
