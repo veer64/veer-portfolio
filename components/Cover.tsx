@@ -40,7 +40,7 @@ export default function Cover() {
         >
           <TagBar
             left="ISSUE NO. 01"
-            center="APRIL 2026"
+            center="DECEMBER 2026"
             right="THE PORTFOLIO"
           />
         </motion.div>
