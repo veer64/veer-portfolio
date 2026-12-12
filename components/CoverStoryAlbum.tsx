@@ -63,6 +63,8 @@ function AlbumCard({
 }) {
   const uid = useId();
   const wrapperRef = useRef<HTMLDivElement>(null);
+  const backRef = useRef<HTMLSpanElement>(null);
+  const statRef = useRef<HTMLSpanElement>(null);
   const hasDealt = useRef(false);
   const controls = useAnimationControls();
   const [flipped, setFlipped] = useState(false);
@@ -89,6 +91,27 @@ function AlbumCard({
       transition: { duration: 0.8, delay: index * 0.15, ease: EASE_OUT },
     });
   }, [dealt, reduce, controls, card.rotate, index]);
+
+  // The stat stays on one line: a stat too long for the card (e.g. "13/30 → 26/30") shrinks just enough to fit.
+  useEffect(() => {
+    const back = backRef.current;
+    const stat = statRef.current;
+    if (!back || !stat) return;
+    let cancelled = false;
+    const fit = () => {
+      if (cancelled) return;
+      stat.style.fontSize = '';
+      const over = stat.scrollWidth / stat.clientWidth;
+      if (over > 1) stat.style.fontSize = `${parseFloat(getComputedStyle(stat).fontSize) / over - 0.5}px`;
+    };
+    const observer = new ResizeObserver(fit);
+    observer.observe(back);
+    document.fonts.ready.then(fit);
+    return () => {
+      cancelled = true;
+      observer.disconnect();
+    };
+  }, []);
 
   const lifted = hovered && !reduce;
   const photoId = `${uid}-photo`;
@@ -155,22 +178,30 @@ function AlbumCard({
 
           {/* BACK — turned 180° so it reads the right way round once the card flips */}
           <span
+            ref={backRef}
             id={backId}
             className="absolute inset-0 flex flex-col p-6 lg:p-7 bg-ink text-cream border-[1.5px] border-ink shadow-[12px_12px_0_#C8102E] backface-hidden rotate-y-180 transition-opacity duration-300 motion-reduce:rotate-y-0 motion-reduce:opacity-0 motion-reduce:group-aria-pressed:opacity-100"
           >
-            <span
-              className="block font-display italic font-black text-red text-5xl sm:text-4xl md:text-5xl leading-[1] tracking-[-0.02em]"
-              style={OPSZ_144}
-            >
-              {card.stat}
+            <span className="block font-mono text-[9px] uppercase tracking-[0.09em] text-red font-extrabold">
+              {card.label}
             </span>
-            <span
-              className="block mt-4 font-display italic font-normal text-cream/85 text-lg sm:text-base md:text-lg leading-[1.45]"
-              style={OPSZ_72}
-            >
-              {card.copy}
+            {/* Stat and copy, centred in the space between the label and the footer */}
+            <span className="flex-1 min-h-0 flex flex-col justify-center py-4">
+              <span
+                ref={statRef}
+                className="block whitespace-nowrap font-display italic font-black text-red text-[4rem] sm:text-[3rem] md:text-[4rem] leading-[1] tracking-[-0.02em]"
+                style={OPSZ_144}
+              >
+                {card.stat}
+              </span>
+              <span
+                className="block mt-4 font-display italic font-normal text-cream/85 text-lg sm:text-base md:text-lg leading-[1.45]"
+                style={OPSZ_72}
+              >
+                {card.copy}
+              </span>
             </span>
-            <span className="mt-auto block">
+            <span className="block">
               <span className="block font-mono text-[11px] uppercase tracking-[0.12em] text-cream/70 font-medium">
                 FPL COPILOT · NO. {card.no}
               </span>

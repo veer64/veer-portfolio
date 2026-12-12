@@ -27,6 +27,14 @@ const LINKS = [
   { label: '→ GitHub', href: 'https://github.com/veer64/fpl-copilot' },
 ];
 
+// Same look as the site's existing buttons; the first Part I button and the "Try asking" button are red.
+const BUTTON =
+  'inline-flex items-center justify-center px-5 h-[46px] font-mono text-[13px] uppercase tracking-[0.03em] font-medium no-underline transition-colors duration-300';
+const BUTTON_RED = 'bg-red text-cream hover:bg-ink';
+const BUTTON_INK = 'bg-ink text-cream hover:bg-red';
+
+const PROMPTS = ['Who should I captain?', 'Plan my next two transfers.', 'Is Saka fit?'];
+
 const STRIP = [
   { label: 'BUILT', value: 'JUL → DEC 2026' },
   { label: 'ROLE', value: 'SOLO BUILD' },
@@ -68,7 +76,19 @@ const PROOF = [
   },
 ];
 
+// #C8102E is 2.85:1 on the tinted 2025-26 row; this lighter red of the same hue is 5.0:1 there.
+const FINISH_HIGHLIGHT = 'text-[#F1556E]';
+
 const PILLS = ['27 TOOLS', '$24 / MONTH TO RUN', '10 ANSWER TYPES WRITTEN BY CODE'];
+
+// Small red "up" mark before a points gain.
+function Up() {
+  return (
+    <span className="text-red not-italic text-[0.55em] align-[0.2em] mr-[0.3em]" aria-hidden="true">
+      ▲
+    </span>
+  );
+}
 
 function fadeUp(inView: boolean, delay = 0, y = 24) {
   return {
@@ -85,6 +105,7 @@ export default function CoverStory() {
   const stripRef = useRef(null);
   const figureRef = useRef(null);
   const photoRef = useRef(null);
+  const tryRef = useRef(null);
   // Part II
   const tagbar2Ref = useRef(null);
   const hero2Ref = useRef(null);
@@ -99,6 +120,7 @@ export default function CoverStory() {
   const stripInView = useInView(stripRef, { once: true, margin: '-80px' });
   const figureInView = useInView(figureRef, { once: true, margin: '-80px' });
   const photoInView = useInView(photoRef, { once: true, margin: '-80px' });
+  const tryInView = useInView(tryRef, { once: true, margin: '-80px' });
   const tagbar2InView = useInView(tagbar2Ref, { once: true, margin: '-80px' });
   const hero2InView = useInView(hero2Ref, { once: true, margin: '-80px' });
   const panelInView = useInView(panelRef, { once: true, margin: '-80px' });
@@ -179,9 +201,7 @@ export default function CoverStory() {
                   href={link.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`inline-flex items-center justify-center px-5 h-[46px] font-mono text-[13px] uppercase tracking-[0.03em] font-medium no-underline transition-colors duration-300 ${
-                    i === 0 ? 'bg-red text-cream hover:bg-ink' : 'bg-ink text-cream hover:bg-red'
-                  }`}
+                  className={`${BUTTON} ${i === 0 ? BUTTON_RED : BUTTON_INK}`}
                 >
                   {link.label}
                 </a>
@@ -270,33 +290,61 @@ export default function CoverStory() {
             <CoverStoryAlbum />
           </div>
 
-          {/* FIG. 02 — The launch film, last frame */}
-          <motion.div
-            ref={photoRef}
-            className="mt-16 lg:mt-24 max-w-[960px] mx-auto"
-            initial={{ opacity: 0, y: 40 }}
-            animate={photoInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 40 }}
-            transition={{ duration: 0.9, ease: EASE_OUT }}
-          >
-            <PhotoCard
-              src="/photos/fpl-copilot-cover.jpg"
-              alt="Last frame of the FPL Copilot launch film: the FPL Copilot logo, the address fplcopilot.app and the line Try it as a guest. No sign-up."
-              width={960}
-              height={540}
-              label="COVER STORY"
-              fig="FIG. 02"
-              caption="The launch film, last frame."
-            />
-            <a
-              href="https://lnkd.in/p/gA6rGuUq"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block mt-4 font-display italic font-bold text-red text-lg lg:text-xl underline decoration-red/40 underline-offset-4 hover:decoration-red transition-colors"
-              style={OPSZ_72}
+          {/* FIG. 02 — The launch film, last frame · beside it on lg+, TRY ASKING */}
+          <div className="mt-16 lg:mt-24 max-w-[960px] lg:max-w-none mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <motion.div
+              ref={photoRef}
+              className="lg:col-span-8"
+              initial={{ opacity: 0, y: 40 }}
+              animate={photoInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 40 }}
+              transition={{ duration: 0.9, ease: EASE_OUT }}
             >
-              → Watch the launch film on LinkedIn
-            </a>
-          </motion.div>
+              <PhotoCard
+                src="/photos/fpl-copilot-cover.jpg"
+                alt="Last frame of the FPL Copilot launch film: the FPL Copilot logo, the address fplcopilot.app and the line Try it as a guest. No sign-up."
+                width={960}
+                height={540}
+                label="COVER STORY"
+                fig="FIG. 02"
+                caption="The launch film, last frame."
+              />
+              <a
+                href="https://lnkd.in/p/gA6rGuUq"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block mt-4 font-display italic font-bold text-red text-lg lg:text-xl underline decoration-red/40 underline-offset-4 hover:decoration-red transition-colors"
+                style={OPSZ_72}
+              >
+                → Watch the launch film on LinkedIn
+              </a>
+            </motion.div>
+
+            <div ref={tryRef} className="lg:col-span-4">
+              <motion.div {...fadeUp(tryInView, 0.1, 16)}>
+                <Kicker>TRY ASKING</Kicker>
+              </motion.div>
+              <ul className="mt-6 lg:mt-8 space-y-4">
+                {PROMPTS.map((prompt, i) => (
+                  <motion.li
+                    key={prompt}
+                    className="font-display italic font-normal text-ink text-2xl lg:text-[1.75rem] leading-[1.35]"
+                    style={OPSZ_72}
+                    {...fadeUp(tryInView, 0.25 + i * 0.12, 16)}
+                  >
+                    <span className="text-red mr-2" aria-hidden="true">
+                      →
+                    </span>
+                    {prompt}
+                  </motion.li>
+                ))}
+              </ul>
+              <motion.div className="mt-8 lg:mt-10" {...fadeUp(tryInView, 0.65, 16)}>
+                <a href={LINKS[0].href} target="_blank" rel="noopener noreferrer" className={`${BUTTON} ${BUTTON_RED}`}>
+                  {LINKS[0].label}
+                </a>
+              </motion.div>
+            </div>
+          </div>
         </div>
 
         {/* ============================================================
@@ -396,12 +444,13 @@ export default function CoverStory() {
                           {row.season}
                         </span>
                         <motion.span
-                          className="font-display italic font-bold text-red text-xl lg:text-2xl"
+                          className="font-display italic font-bold text-cream text-xl lg:text-2xl"
                           style={OPSZ_72}
                           initial={{ opacity: 0 }}
                           animate={{ opacity: raceShown ? 1 : 0 }}
                           transition={reduce ? { duration: 0 } : { duration: 0.4, delay: delay + 0.9, ease: EASE_FADE }}
                         >
+                          <Up />
                           {row.gap}
                         </motion.span>
                       </div>
@@ -437,7 +486,7 @@ export default function CoverStory() {
                     <tr className="border-b border-cream/20">
                       <th
                         scope="col"
-                        className="py-3 pr-4 font-mono text-[12px] uppercase tracking-widest font-bold text-red whitespace-nowrap"
+                        className="py-3 pl-4 pr-4 font-mono text-[12px] uppercase tracking-widest font-bold text-red whitespace-nowrap"
                       >
                         SEASON
                       </th>
@@ -463,7 +512,7 @@ export default function CoverStory() {
                   </thead>
                   <tbody>
                     {SEASONS.map((row, i) => {
-                      const tone = row.highlight ? 'text-red' : 'text-cream';
+                      const weight = row.highlight ? 'font-black' : 'font-bold';
                       return (
                         <motion.tr
                           key={row.season}
@@ -473,26 +522,35 @@ export default function CoverStory() {
                           animate={panelInView ? { opacity: 1, x: 0 } : { opacity: 0, x: 12 }}
                           transition={{ duration: 0.6, delay: 0.5 + i * 0.15, ease: EASE_FADE }}
                         >
-                          <td className="py-5 pr-4 whitespace-nowrap">
+                          <td
+                            className={`py-5 pl-4 pr-4 whitespace-nowrap ${
+                              row.highlight ? 'shadow-[inset_3px_0_0_#C8102E]' : ''
+                            }`}
+                          >
                             <span
-                              className={`font-display italic font-bold text-2xl lg:text-3xl leading-tight ${tone}`}
+                              className={`font-display italic ${weight} text-cream text-2xl lg:text-3xl leading-tight`}
                               style={OPSZ_72}
                             >
                               {row.season}
                             </span>
                           </td>
                           <td className="py-5 px-4 text-right whitespace-nowrap">
-                            <span className={`font-display italic font-bold text-3xl lg:text-4xl ${tone}`} style={OPSZ_72}>
+                            <span className={`font-display italic ${weight} text-cream text-3xl lg:text-4xl`} style={OPSZ_72}>
                               {row.total}
                             </span>
                           </td>
                           <td className="py-5 px-4 text-right whitespace-nowrap">
-                            <span className={`font-display italic font-bold text-2xl lg:text-3xl ${tone}`} style={OPSZ_72}>
+                            <span
+                              className={`font-display italic ${weight} text-2xl lg:text-3xl ${
+                                row.highlight ? FINISH_HIGHLIGHT : 'text-cream'
+                              }`}
+                              style={OPSZ_72}
+                            >
                               {row.finish}
                             </span>
                           </td>
                           <td className="py-5 pl-4 text-right whitespace-nowrap">
-                            <span className={`font-display italic font-bold text-2xl lg:text-3xl ${tone}`} style={OPSZ_72}>
+                            <span className={`font-display italic ${weight} text-cream text-2xl lg:text-3xl`} style={OPSZ_72}>
                               {row.gap}
                             </span>
                           </td>
@@ -509,7 +567,11 @@ export default function CoverStory() {
               style={OPSZ_72}
               {...fadeUp(panelInView, 1.0, 12)}
             >
-              <span className="text-red font-bold">+362</span> points a season over the average manager.
+              <span className="text-cream font-bold">
+                <Up />
+                +362
+              </span>{' '}
+              points a season over the average manager.
             </motion.p>
 
             {/* Three cards, dashed dividers between them */}
