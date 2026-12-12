@@ -208,12 +208,12 @@ export default function ChooseYourRead() {
               isVisible={isVisible}
               laneNumber="01"
               label="The Full Story"
-              time="~12 Min"
+              time="~15 Min"
               hero="The whole thing."
               body="Everything I'd say over coffee."
-              tags={['Roots', 'Hustle', 'The Move', "What's Next", 'Closing']}
+              tags={['Cover Story', 'Roots', 'Hustle', 'The Move', "What's Next", 'Closing']}
               ctaText="Read From The Top"
-              targetHash="#roots"
+              targetHash="#cover-story"
               accent="top"
             />
 
@@ -222,12 +222,12 @@ export default function ChooseYourRead() {
               isVisible={isVisible}
               laneNumber="02"
               label="The Work"
-              time="~5 Min"
+              time="~8 Min"
               hero="Skip to the receipts."
               body="For the read where the work is the point."
-              tags={['New York Life', 'Tech Mahindra', 'Tredence', "What's Next"]}
+              tags={['FPL Copilot', 'New York Life', 'Tech Mahindra', 'Tredence', "What's Next"]}
               ctaText="Jump To The Work"
-              targetHash="#hustle"
+              targetHash="#cover-story"
               accent="bottom"
             />
           </div>

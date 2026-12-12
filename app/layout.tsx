@@ -27,11 +27,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://veer-sanghavi-64.vercel.app"),
   title: "Veer Sanghavi · The Comeback Kid",
   description:
-    "Vol. 01 · A portfolio by Veer Sanghavi. AI Engineer working with LLMs, RAG, agents, and computer vision. Currently at the American Arbitration Association, previously New York Life.",
+    "Vol. 01 · A portfolio by Veer Sanghavi. AI Engineer working with LLMs, RAG, agents, and computer vision. Builder of FPL Copilot (fplcopilot.app). Currently at the American Arbitration Association, previously New York Life.",
   openGraph: {
     title: "Veer Sanghavi · The Comeback Kid",
     description:
-      "Vol. 01 · A portfolio. AI Engineer working with LLMs, RAG, agents, and computer vision.",
+      "Vol. 01 · A portfolio. AI Engineer working with LLMs, RAG, agents, and computer vision. Builder of FPL Copilot.",
     url: "https://veer-sanghavi-64.vercel.app",
     siteName: "Veer Sanghavi · Portfolio",
     images: [
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Veer Sanghavi · The Comeback Kid",
     description:
-      "Vol. 01 · A portfolio. AI Engineer working with LLMs, RAG, agents, and computer vision.",
+      "Vol. 01 · A portfolio. AI Engineer working with LLMs, RAG, agents, and computer vision. Builder of FPL Copilot.",
     images: ["/og-image.png"],
   },
 };

@@ -5,6 +5,7 @@ import { useRef } from 'react';
 import TagBar from '@/components/TagBar';
 import Kicker from '@/components/Kicker';
 import PhotoCard from '@/components/PhotoCard';
+import { scrollToSection } from '@/lib/scrollToSection';
 
 export default function TheNext() {
   const sectionRef = useRef(null);
@@ -207,7 +208,7 @@ export default function TheNext() {
 
         </div>
 
-        {/* Footer line — BEGIN · CHAPTER 04 + To be Written */}
+        {/* Footer line — BEGIN · CHAPTER 04 + link back up to the Cover Story */}
         <motion.div
           ref={footerRef}
           className="mt-16 lg:mt-20 flex flex-col md:flex-row justify-between items-start md:items-center gap-3 border-t-[1.5px] border-ink pt-6"
@@ -218,12 +219,14 @@ export default function TheNext() {
           <div className="font-mono text-[16px] uppercase tracking-widest text-ink/50 font-medium">
             BEGIN · CHAPTER 04 · WHAT&rsquo;S NEXT
           </div>
-          <div
-            className="font-display italic font-bold text-red text-[20px] leading-tight tracking-[-0.003em]"
+          <button
+            type="button"
+            onClick={() => scrollToSection('#cover-story')}
+            className="font-display italic font-bold text-red text-[20px] leading-tight tracking-[-0.003em] cursor-pointer hover:underline underline-offset-4"
             style={{ fontVariationSettings: '"opsz" 72, "SOFT" 0' }}
           >
-            To be Written.
-          </div>
+            Written. ↑ The cover story
+          </button>
         </motion.div>
 
       </div>

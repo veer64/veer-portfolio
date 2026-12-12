@@ -13,6 +13,7 @@ import ResearchShelf from '@/components/ResearchShelf';
 import TheMove from '@/components/TheMove';
 import TheNext from '@/components/TheNext';
 import Closing from '@/components/Closing';
+import CoverStory from '@/components/CoverStory';
 
 export default function Home() {
   return (
@@ -24,6 +25,12 @@ export default function Home() {
       <SectionBreak label="Reader's Cut" />
 
       <ChooseYourRead />
+
+      <SectionBreak label="Cover Story" />
+
+      <section id="cover-story" className="page-section">
+        <CoverStory />
+      </section>
 
       <section id="roots" className="page-section">
         <RootsBrother />
