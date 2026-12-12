@@ -1,10 +1,11 @@
 'use client';
 
-import { MotionConfig, motion, useInView } from 'framer-motion';
+import { MotionConfig, motion, useInView, useReducedMotion } from 'framer-motion';
 import { useRef } from 'react';
 import TagBar from '@/components/TagBar';
 import Kicker from '@/components/Kicker';
 import PhotoCard from '@/components/PhotoCard';
+import CoverStoryAlbum from '@/components/CoverStoryAlbum';
 import { scrollToSection } from '@/lib/scrollToSection';
 
 const EASE_FADE = [0.4, 0, 0.2, 1] as const;
@@ -46,10 +47,14 @@ const STEPS = [
 ];
 
 const SEASONS = [
-  { season: '2023-24', total: '2,387', finish: 'Top 3.91%', gap: '+384', highlight: false },
-  { season: '2024-25', total: '2,325', finish: 'Top 10.70%', gap: '+317', highlight: false },
-  { season: '2025-26', total: '2,279', finish: 'Top 2.12%', gap: '+384', highlight: true },
+  { season: '2023-24', total: '2,387', average: '2,003', finish: 'Top 3.91%', gap: '+384', highlight: false },
+  { season: '2024-25', total: '2,325', average: '2,008', finish: 'Top 10.70%', gap: '+317', highlight: false },
+  { season: '2025-26', total: '2,279', average: '1,895', finish: 'Top 2.12%', gap: '+384', highlight: true },
 ];
+
+// FIG. 03 scale: zero-based, full bar width = 2,500 points.
+const RACE_MAX = 2500;
+const toPoints = (s: string) => Number(s.replace(/,/g, ''));
 
 const PROOF = [
   {
@@ -84,6 +89,7 @@ export default function CoverStory() {
   const tagbar2Ref = useRef(null);
   const hero2Ref = useRef(null);
   const panelRef = useRef(null);
+  const raceRef = useRef(null);
   const proofRef = useRef(null);
   const pillsRef = useRef(null);
   const footerRef = useRef(null);
@@ -96,9 +102,14 @@ export default function CoverStory() {
   const tagbar2InView = useInView(tagbar2Ref, { once: true, margin: '-80px' });
   const hero2InView = useInView(hero2Ref, { once: true, margin: '-80px' });
   const panelInView = useInView(panelRef, { once: true, margin: '-80px' });
+  const raceInView = useInView(raceRef, { once: true, margin: '-80px' });
   const proofInView = useInView(proofRef, { once: true, margin: '-80px' });
   const pillsInView = useInView(pillsRef, { once: true, margin: '-80px' });
   const footerInView = useInView(footerRef, { once: true, margin: '-80px' });
+
+  // Bars are widths, not transforms, so MotionConfig does not cover them: with reduced motion they render full at once.
+  const reduce = useReducedMotion() ?? false;
+  const raceShown = reduce || raceInView;
 
   return (
     // reducedMotion="user": transforms (slides, lifts) jump straight to their end state when the OS asks for less motion.
@@ -254,6 +265,11 @@ export default function CoverStory() {
             </ol>
           </motion.section>
 
+          {/* THE STICKER ALBUM */}
+          <div className="mt-16 lg:mt-24">
+            <CoverStoryAlbum />
+          </div>
+
           {/* FIG. 02 — The launch film, last frame */}
           <motion.div
             ref={photoRef}
@@ -337,6 +353,79 @@ export default function CoverStory() {
               </h3>
               <div className="font-mono text-[12px] uppercase tracking-widest font-bold text-cream/70 md:text-right max-w-[440px]">
                 EACH DEADLINE REBUILT USING ONLY THE DATA THAT EXISTED THEN
+              </div>
+            </div>
+
+            {/* FIG. 03 — THE SEASON RACE */}
+            <div
+              ref={raceRef}
+              className="px-8 lg:px-12 pt-8 lg:pt-10 pb-8 lg:pb-10 border-b border-dashed border-cream/15"
+            >
+              <div className="mb-6 lg:mb-8 flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+                <div className="font-mono text-[11px] uppercase tracking-widest font-bold text-red">
+                  FIG. 03 · THE SEASON RACE
+                </div>
+                <div className="flex flex-wrap gap-x-5 gap-y-1 font-mono text-[11px] uppercase tracking-widest font-bold text-cream/80">
+                  <span>
+                    <span className="text-red" aria-hidden="true">
+                      ■
+                    </span>{' '}
+                    FPL COPILOT
+                  </span>
+                  <span>
+                    <span className="text-cream/40" aria-hidden="true">
+                      ■
+                    </span>{' '}
+                    AVERAGE MANAGER
+                  </span>
+                </div>
+              </div>
+
+              <div className="space-y-6 lg:space-y-7">
+                {SEASONS.map((row, i) => {
+                  const delay = 0.2 + i * 0.15;
+                  const grow = reduce ? { duration: 0 } : { duration: 0.9, delay, ease: EASE_OUT };
+                  const bars = [
+                    { key: 'model', value: row.total, fill: 'bg-red', text: 'text-cream' },
+                    { key: 'average', value: row.average, fill: 'bg-cream/40', text: 'text-cream/70' },
+                  ];
+                  return (
+                    <div key={row.season}>
+                      <div className="mr-16 mb-2 flex items-baseline justify-between gap-4">
+                        <span className="font-display italic font-bold text-cream text-xl lg:text-2xl" style={OPSZ_72}>
+                          {row.season}
+                        </span>
+                        <motion.span
+                          className="font-display italic font-bold text-red text-xl lg:text-2xl"
+                          style={OPSZ_72}
+                          initial={{ opacity: 0 }}
+                          animate={{ opacity: raceShown ? 1 : 0 }}
+                          transition={reduce ? { duration: 0 } : { duration: 0.4, delay: delay + 0.9, ease: EASE_FADE }}
+                        >
+                          {row.gap}
+                        </motion.span>
+                      </div>
+                      <div className="space-y-1.5">
+                        {bars.map((bar) => (
+                          <div key={bar.key} className="relative mr-16 h-5 lg:h-6 bg-cream/[0.06]">
+                            <motion.div
+                              className={`absolute inset-y-0 left-0 ${bar.fill}`}
+                              initial={{ width: '0%' }}
+                              animate={{ width: raceShown ? `${(toPoints(bar.value) / RACE_MAX) * 100}%` : '0%' }}
+                              transition={grow}
+                            >
+                              <span
+                                className={`absolute left-full top-1/2 -translate-y-1/2 ml-2 font-mono text-[13px] font-bold whitespace-nowrap ${bar.text}`}
+                              >
+                                {bar.value}
+                              </span>
+                            </motion.div>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
             </div>
 
